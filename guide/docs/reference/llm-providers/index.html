@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">LLM 프로바이더와 프롬프트 | Sogon</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:image" content="https://sogon.dev/og.png"><meta data-rh="true" name="twitter:image" content="https://sogon.dev/og.png"><meta data-rh="true" property="og:url" content="https://sogon.dev/guide/docs/reference/llm-providers/"><meta data-rh="true" property="og:locale" content="ko_KR"><meta data-rh="true" property="og:locale:alternate" content="en_US"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="LLM 프로바이더와 프롬프트 | Sogon"><meta data-rh="true" name="description" content="프로바이더별 특징, 교정 모드, 프롬프트 템플릿, LLM으로 전송되는 내용을 정리합니다."><meta data-rh="true" property="og:description" content="프로바이더별 특징, 교정 모드, 프롬프트 템플릿, LLM으로 전송되는 내용을 정리합니다."><link data-rh="true" rel="icon" href="/guide/img/icon.png"><link data-rh="true" rel="canonical" href="https://sogon.dev/guide/docs/reference/llm-providers/"><link data-rh="true" rel="alternate" href="https://sogon.dev/guide/docs/reference/llm-providers/" hreflang="ko-KR"><link data-rh="true" rel="alternate" href="https://sogon.dev/guide/en/docs/reference/llm-providers/" hreflang="en-US"><link data-rh="true" rel="alternate" href="https://sogon.dev/guide/docs/reference/llm-providers/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LLM 프로바이더","item":"https://sogon.dev/guide/docs/reference/llm-providers"}]}</script><link rel="stylesheet" href="/guide/assets/css/styles.94e14ded.css">
-<script src="/guide/assets/js/runtime~main.d46ab261.js" defer="defer"></script>
+<script src="/guide/assets/js/runtime~main.3ed606b3.js" defer="defer"></script>
 <script src="/guide/assets/js/main.dd43002d.js" defer="defer"></script>
 </head>
 <body>
@@ -38,6 +38,7 @@
 <li class="">실행 파일, 연결 테스트, 함께 실리는 전역 설정 안내는 설정 → LLM 맨 아래 <code>kiro-cli</code> 절에 모여 있습니다.</li>
 <li class="">실행 파일은 <code>~/.local/bin/kiro-cli</code>, <code>/opt/homebrew/bin/kiro-cli</code>, <code>/usr/local/bin/kiro-cli</code>, <code>/Applications/Kiro CLI.app</code> 순서로 찾습니다. 경로를 직접 적으면 그 경로만 씁니다.</li>
 <li class="">로그인은 kiro-cli 쪽에서 합니다. 터미널에서 <code>kiro-cli login</code>을 실행하세요. 소곤은 키를 받지 않습니다.</li>
+<li class="">kiro-cli가 설치되어 있지 않으면 <code>kiro-cli</code> 절에 설치 명령(<code>curl -fsSL https://cli.kiro.dev/install | bash</code>)과 <code>복사</code>, <code>설치 페이지 열기</code>, <code>다시 확인</code>이 나옵니다. 로그인이 안 되어 호출이 끝나면 <code>kiro-cli login</code>을 안내합니다.</li>
 </ul>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="부르는-방식">부르는 방식<a href="#부르는-방식" class="hash-link" aria-label="부르는 방식에 대한 직접 링크" title="부르는 방식에 대한 직접 링크" translate="no">​</a></h3>
 <ul>
