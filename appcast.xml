@@ -15,6 +15,54 @@
     <description>Sogon 업데이트 피드</description>
     <language>ko</language>
     <item>
+      <title>0.35.0</title>
+      <pubDate>Wed, 09 Dec 2026 00:32:47 +0900</pubDate>
+      <sparkle:version>81</sparkle:version>
+      <sparkle:shortVersionString>0.35.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/ddiiwoong/sogon-site/releases/tag/v0.35.0</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[
+<style>
+body { margin: 0; padding: 0; line-height: 1.55; }
+h1, h2, h3 { line-height: 1.3; margin: 1.1em 0 0.45em; }
+h1 { font-size: 1.35em; }
+h2 { font-size: 1.15em; }
+h3 { font-size: 1.02em; }
+h2:first-child, h3:first-child, p:first-child { margin-top: 0; }
+p { margin: 0.55em 0; }
+ul { margin: 0.5em 0; padding-left: 1.3em; }
+li { margin: 0.25em 0; }
+code { font-family: ui-monospace, Menlo, monospace; font-size: 0.92em; padding: 0.1em 0.3em; border-radius: 3px; }
+pre { font-family: ui-monospace, Menlo, monospace; font-size: 0.92em; padding: 0.6em 0.8em; border-radius: 4px; overflow-x: auto; }
+pre code { padding: 0; background: none; }
+blockquote { margin: 0.6em 0; padding: 0.1em 0 0.1em 0.8em; border-left: 3px solid currentColor; }
+table { border-collapse: collapse; margin: 0.7em 0; width: 100%; }
+th, td { text-align: left; padding: 0.35em 0.6em; border-bottom: 1px solid currentColor; vertical-align: top; }
+th { font-weight: 600; }
+hr { border: 0; border-top: 1px solid currentColor; margin: 1.2em 0; }
+code, pre { background: rgba(127, 127, 127, 0.18); }
+@media (prefers-color-scheme: dark) {
+  html { color-scheme: dark; color: #ffffff; }
+  a { color: #419CFF; }
+}
+@supports (color: color-mix(in srgb, currentColor 20%, transparent)) {
+  th, td, hr { border-color: color-mix(in srgb, currentColor 22%, transparent); }
+  blockquote { border-left-color: color-mix(in srgb, currentColor 35%, transparent); }
+}
+</style>
+<h2>아이폰에서 녹음한 것을 Mac에서 가져와 전사합니다</h2>
+<p>아이폰 앱 <strong>소곤 녹음기</strong>로 녹음하면 iCloud Drive의 <code>Sogon</code> 폴더에 녹음이 올라갑니다. Mac 소곤이 그 녹음을 가져와 회의 세션으로 전사합니다.</p>
+<p>설정 → 기록 → 회의 녹음의 파일 가져오기 아래에 있는 <code>아이폰 녹음 가져오기</code>를 켜면 됩니다. 기본은 꺼져 있습니다. 켜면 받은함을 바로 한 번 훑고, 그 뒤로는 새 녹음이 올라올 때마다 가져옵니다.</p>
+<ul><li>가져온 녹음은 파일 가져오기와 같은 줄로 쌓이고, 끝나면 회의 목록에 나타납니다.</li><li>가져간 녹음은 같은 폴더의 <code>Imported</code>로 옮겨, 같은 녹음을 두 번 가져오지 않습니다.</li><li>이 Mac에 아직 내려받지 않은 녹음은 iCloud에 내려받기를 요청하고, 다 받아진 뒤에 가져옵니다.</li></ul>
+<h2>아이폰 앱</h2>
+<p>아이폰에서 녹음해 이 Mac으로 보내는 <strong>소곤 녹음기</strong>는 <a href="https://testflight.apple.com/join/TTRpgJvg">TestFlight 베타 참여</a>에서 받습니다.</p>
+]]></description>
+      <enclosure url="https://github.com/ddiiwoong/sogon-site/releases/download/v0.35.0/Sogon.dmg"
+                 length="26055819"
+                 type="application/octet-stream"
+                 sparkle:edSignature="RyLAlJ5ub3Af/RV6gPKaDS30khSdluOOKyROudrnf5p/gHym5kvdAeHrYh8ZUiLQOc8H/XzpdpcXMYSCz5w1AA==" />
+    </item>
+    <item>
       <title>0.34.11</title>
       <pubDate>Thu, 03 Dec 2026 00:18:13 +0900</pubDate>
       <sparkle:version>80</sparkle:version>
