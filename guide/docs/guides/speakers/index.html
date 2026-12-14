@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">화자 붙이기 | Sogon</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:image" content="https://sogon.dev/og.png"><meta data-rh="true" name="twitter:image" content="https://sogon.dev/og.png"><meta data-rh="true" property="og:url" content="https://sogon.dev/guide/docs/guides/speakers/"><meta data-rh="true" property="og:locale" content="ko_KR"><meta data-rh="true" property="og:locale:alternate" content="en_US"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="화자 붙이기 | Sogon"><meta data-rh="true" name="description" content="회의 전사문에 누가 언제 말했는지 붙이고 이름을 짓습니다."><meta data-rh="true" property="og:description" content="회의 전사문에 누가 언제 말했는지 붙이고 이름을 짓습니다."><link data-rh="true" rel="icon" href="/guide/img/icon.png"><link data-rh="true" rel="canonical" href="https://sogon.dev/guide/docs/guides/speakers/"><link data-rh="true" rel="alternate" href="https://sogon.dev/guide/docs/guides/speakers/" hreflang="ko-KR"><link data-rh="true" rel="alternate" href="https://sogon.dev/guide/en/docs/guides/speakers/" hreflang="en-US"><link data-rh="true" rel="alternate" href="https://sogon.dev/guide/docs/guides/speakers/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"화자 붙이기","item":"https://sogon.dev/guide/docs/guides/speakers"}]}</script><link rel="stylesheet" href="/guide/assets/css/styles.94e14ded.css">
-<script src="/guide/assets/js/runtime~main.5466839c.js" defer="defer"></script>
+<script src="/guide/assets/js/runtime~main.236ee070.js" defer="defer"></script>
 <script src="/guide/assets/js/main.a9ae9b21.js" defer="defer"></script>
 </head>
 <body>
@@ -27,6 +27,7 @@
 <p><code>화자</code> 탭에서 화자마다 이름을 넣으면 전사문과 <code>.txt</code>·<code>.md</code> 내보내기가 그 이름을 씁니다. 비우면 번호로 돌아갑니다. 이름은 그 세션에서만 유효합니다. 다음 회의의 <code>화자 1</code>은 다른 사람일 수 있습니다.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="알아-둘-점">알아 둘 점<a href="#알아-둘-점" class="hash-link" aria-label="알아 둘 점에 대한 직접 링크" title="알아 둘 점에 대한 직접 링크" translate="no">​</a></h2>
 <ul>
+<li class="">화자 붙이기는 전사 엔진을 가리지 않습니다. Cohere Transcribe 2를 비롯해 어느 엔진으로 전사한 세션에도 붙습니다. 세션 오디오가 있어야 하므로, 녹음하면서 전사하는 회의는 설정 → STT → 처리 옵션의 <code>세그먼트 오디오 보관</code>을 켜 둡니다.</li>
 <li class="">마이크와 시스템 오디오를 함께 녹음한 세션은 마이크 쪽을 <code>나</code> 한 사람으로 두고 시스템 오디오 쪽만 화자를 나눕니다.</li>
 <li class="">같은 화자도 2초 넘게 쉬면 다른 발언으로 나눠 시각을 붙입니다.</li>
 <li class="">결과 옆에 시각 일치율이 표시됩니다. 일치율이 낮을수록 시각을 추정으로 채운 부분이 많습니다.</li>
