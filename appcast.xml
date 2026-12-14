@@ -15,6 +15,72 @@
     <description>Sogon 업데이트 피드</description>
     <language>ko</language>
     <item>
+      <title>0.36.0</title>
+      <pubDate>Mon, 14 Dec 2026 16:27:48 +0900</pubDate>
+      <sparkle:version>83</sparkle:version>
+      <sparkle:shortVersionString>0.36.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/ddiiwoong/sogon-site/releases/tag/v0.36.0</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[
+<style>
+body { margin: 0; padding: 0; line-height: 1.55; }
+h1, h2, h3 { line-height: 1.3; margin: 1.1em 0 0.45em; }
+h1 { font-size: 1.35em; }
+h2 { font-size: 1.15em; }
+h3 { font-size: 1.02em; }
+h2:first-child, h3:first-child, p:first-child { margin-top: 0; }
+p { margin: 0.55em 0; }
+ul { margin: 0.5em 0; padding-left: 1.3em; }
+li { margin: 0.25em 0; }
+code { font-family: ui-monospace, Menlo, monospace; font-size: 0.92em; padding: 0.1em 0.3em; border-radius: 3px; }
+pre { font-family: ui-monospace, Menlo, monospace; font-size: 0.92em; padding: 0.6em 0.8em; border-radius: 4px; overflow-x: auto; }
+pre code { padding: 0; background: none; }
+blockquote { margin: 0.6em 0; padding: 0.1em 0 0.1em 0.8em; border-left: 3px solid currentColor; }
+table { border-collapse: collapse; margin: 0.7em 0; width: 100%; }
+th, td { text-align: left; padding: 0.35em 0.6em; border-bottom: 1px solid currentColor; vertical-align: top; }
+th { font-weight: 600; }
+hr { border: 0; border-top: 1px solid currentColor; margin: 1.2em 0; }
+code, pre { background: rgba(127, 127, 127, 0.18); }
+@media (prefers-color-scheme: dark) {
+  html { color-scheme: dark; color: #ffffff; }
+  a { color: #419CFF; }
+}
+@supports (color: color-mix(in srgb, currentColor 20%, transparent)) {
+  th, td, hr { border-color: color-mix(in srgb, currentColor 22%, transparent); }
+  blockquote { border-left-color: color-mix(in srgb, currentColor 35%, transparent); }
+}
+</style>
+<h2>새 전사 엔진 Cohere Transcribe 2</h2>
+<p>설정 → STT → 음성 인식 엔진에 <code>Cohere Transcribe 2 (로컬)</code>이 생겼습니다. Cohere가 공개한 음성 인식 모델(Apache 2.0)을 이 Mac에서 Core ML로 돌립니다. 오디오는 Mac 밖으로 나가지 않습니다.</p>
+<ul><li>STT 탭의 <code>Cohere 모델</code>에서 판을 고릅니다. <code>Cohere Transcribe 2</code>(2.1GB)가 기본값이고, <code>Cohere Transcribe 2 Nano</code>(448MB)는 더 작고 빠릅니다. 긴 회의 녹음은 큰 판이 조금 더 정확합니다.</li><li>처음 쓰는 판은 한 번 내려받습니다. 진행률은 STT 탭의 상태 줄과 모델 탭에 나옵니다. Python이나 <code>uv</code>는 필요 없습니다.</li><li>받은 파일은 하나씩 sha256으로 맞춰 봅니다. 받다가 끊기면 다음에 준비할 때 빠진 파일만 다시 받습니다.</li><li>받아쓰기, 회의 녹음, 다시 전사에 쓸 수 있습니다. macOS 15 이상에서 고를 수 있습니다.</li><li>긴 녹음은 35초 단위로 나누되 말이 쉬는 자리에서 자릅니다.</li></ul>
+<p>Apple M6에서 같은 실행 안에 모델을 함께 올려 잰 값입니다.</p>
+<table>
+<thead><tr><th>녹음</th><th>Nano</th><th>Cohere Transcribe 2</th><th>WhisperKit Large v3 Turbo (연산 장치 GPU)</th></tr></thead>
+<tbody>
+<tr><td>국회 회의 18분</td><td>11.3초</td><td>24.0초</td><td>219.9초</td></tr>
+<tr><td>강의 녹음 145초</td><td>1.6초</td><td>3.6초</td><td>33.9초</td></tr>
+<tr><td>받아쓰기 2~3초</td><td>0.07~0.09초</td><td>0.24~0.26초</td><td>0.82~1.24초</td></tr>
+</tbody></table>
+<p>정답이 있는 한국어 음성 364자(공개 낭독 2개, 합성 음성 7개)에서 틀린 글자는 Nano 1자, Cohere Transcribe 2 4자, WhisperKit Large v3 Turbo 5자였습니다. 숫자 표기 차이(<code>세 시</code>와 <code>3시</code>)는 세지 않았습니다. 정답이 없는 실제 녹음 두 개를 Gemini 전사와 견주면 두 녹음 모두 큰 판이 더 가까웠습니다.</p>
+<h2>Cohere 엔진에서 알아 둘 점</h2>
+<ul><li>화자를 나누지 않습니다. 회의가 끝난 뒤 설정 → 기록에서 <code>화자 붙이기</code>(macOS 26 이상)나 <code>AWS Transcribe로 전사</code>로 화자를 붙입니다. 두 방법 모두 세션 오디오가 있어야 하므로 STT → 처리 옵션의 <code>세그먼트 오디오 보관</code>을 켜 둡니다. STT 탭에도 같은 안내가 나옵니다.</li><li>단어 목록을 모델에 넘길 수 없습니다. 제품명 같은 고유명사를 다르게 들을 수 있습니다(시험에서 큰 판은 <code>소곤</code>을 <code>속옷</code>으로 적었습니다). 자주 틀리는 표현은 단어사전의 교정 매핑으로 바로잡습니다.</li><li>실시간 미리보기와 쉼 줄바꿈은 지원하지 않습니다.</li><li>언어가 <code>자동 감지</code>이면 모델이 언어를 고릅니다. 모델 문서에 따르면 4초보다 짧은 말은 언어를 정해 줄 때 더 정확하므로, 받아쓰기에는 전사 언어를 정해 두는 편이 낫습니다.</li></ul>
+<p>자세한 비교와 고르는 법은 사용 설명서의 <a href="https://sogon.dev/guide/docs/reference/stt-models/">음성 인식 엔진과 모델</a>에 있습니다.</p>
+<h2>MLX Audio 기본 모델이 Cohere Transcribe 2로</h2>
+<p>MLX Audio 엔진의 기본 모델이 Qwen3-ASR 1.7B에서 <code>Cohere Transcribe 2</code>(약 2.1GB)로 바뀌었습니다. 같은 Mac에서 잰 값으로 강의 녹음 145초를 Qwen3-ASR 1.7B는 17.9초, Cohere는 3.9초에 전사했고, 정답이 있는 364자에서 틀린 글자는 13자에서 4자로 줄었습니다.</p>
+<ul><li>MLX Audio 모델을 고른 적이 없으면 새 기본값을 씁니다. 처음 준비할 때 모델을 내려받습니다. Qwen3-ASR을 고른 적이 있으면 그대로입니다.</li><li>Qwen3-ASR 1.7B·0.6B는 STT 탭의 <code>MLX Audio 모델</code>에서 계속 고를 수 있습니다.</li><li>Cohere 모델은 mlx-audio 0.6.10 이상이 필요합니다. 업데이트한 뒤 MLX Audio가 처음 준비될 때 Python 패키지를 한 번 새로 받으므로 평소보다 오래 걸립니다. 이제 앱을 업데이트하면 MLX Audio 담당 프로세스도 함께 새 판으로 바뀝니다.</li></ul>
+<h2>소곤 녹음기 0.2.0</h2>
+<p>아이폰 앱에 다른 앱에서 쓰는 받아쓰기 키보드 <strong>소곤 키보드</strong>가 들어왔습니다.</p>
+<ul><li>받아쓴 글을 그대로 넣거나, 교정하거나, LLM에 넣을 프롬프트로 다듬어 넣습니다. 교정과 다듬기는 아이폰 안의 Apple 모델이 합니다.</li><li>키보드 오른쪽 위에 남은 마이크 대기 시간이 보이고, 눌러서 대기를 끝낼 수 있습니다.</li><li>키보드로 넣은 글이 최근 50개까지 남고, 키보드의 시계 키와 앱 설정에서 다시 넣거나 복사합니다.</li><li>녹음 전사를 교정하거나 지시문대로 다시 쓰는 기능과 영어 화면도 함께 들어왔습니다.</li></ul>
+<p>자세한 내용은 사용 설명서의 <a href="https://sogon.dev/guide/docs/guides/iphone-recorder/">아이폰 녹음기</a>에 있습니다.</p>
+<h2>아이폰 앱</h2>
+<p>아이폰에서 녹음해 이 Mac으로 보내는 <strong>소곤 녹음기</strong>는 <a href="https://testflight.apple.com/join/TTRpgJvg">TestFlight 베타 참여</a>에서 받습니다.</p>
+]]></description>
+      <enclosure url="https://github.com/ddiiwoong/sogon-site/releases/download/v0.36.0/Sogon.dmg"
+                 length="26059255"
+                 type="application/octet-stream"
+                 sparkle:edSignature="QeSqEGGwckmWCPHUQXnXJ/m/UZHLgHfkBQwxZqVuxCyooqDbOpRZ2WeitE+xjKY75bMPEqmExcMOkWcpG04RAA==" />
+    </item>
+    <item>
       <title>0.35.1</title>
       <pubDate>Wed, 09 Dec 2026 00:53:01 +0900</pubDate>
       <sparkle:version>82</sparkle:version>
