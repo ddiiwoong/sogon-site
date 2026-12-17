@@ -54,7 +54,7 @@ code, pre { background: rgba(127, 127, 127, 0.18); }
 <p>Cohere Transcribe 모델을 처음 받을 때 <code>Cohere 모델 파일을 받지 못했습니다 (HTTP 503): coremldata.bin</code>이 나오며 멈출 수 있었습니다. Hugging Face 서버가 잠시 응답하지 않을 때 파일 하나라도 실패하면 받기 전체를 그만뒀기 때문입니다.</p>
 <ul><li>이제 서버가 잠시 응답하지 않거나 연결이 끊기면 그 파일을 2초, 5초, 15초 뒤에 다시 받습니다. 서버가 기다릴 시간을 알려 주면 그 시간만큼 기다립니다(최대 60초).</li><li>그래도 받지 못하면 어느 파일인지 경로로 알려 줍니다(<code>Decoder8.mlmodelc/analytics/coremldata.bin</code>처럼). 모델 탭에서 <code>다시 시도</code>를 누르면 이미 받은 파일은 그대로 두고 나머지만 받습니다.</li></ul>
 <h2>아이폰 앱</h2>
-<p>아이폰에서 녹음해 이 Mac으로 보내는 <strong>소곤 녹음기</strong>는 <a href="https://testflight.apple.com/join/TTRpgJvg">TestFlight 베타 참여</a>에서 받습니다.</p>
+<p>아이폰에서 녹음해 이 Mac으로 보내는 <strong>소곤 녹음기</strong>는 <a href="https://apps.apple.com/kr/app/id6843682568">App Store</a>에서 받습니다.</p>
 ]]></description>
       <enclosure url="https://github.com/ddiiwoong/sogon-site/releases/download/v0.36.1/Sogon.dmg"
                  length="26059220"
