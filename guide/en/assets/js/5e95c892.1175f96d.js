@@ -1,1 +1,0 @@
-"use strict";(globalThis.webpackChunksogon_docs||=[]).push([[647],{4249(s,e,r){r.r(e),r.d(e,{default:()=>d});r(384);var a=r(60),c=r(3647),o=r(2196),u=r(3155),n=r(9978),t=r(9820);function d(s){return(0,t.jsx)(o.e3,{className:(0,a.A)(c.G.wrapper.docsPages),children:(0,t.jsx)(n.A,{children:(0,u.v)(s.route.routes)})})}}}]);
