@@ -1,13 +1,21 @@
 # sogon.dev — 전부 색인을 허용한다 (2026-10-15 결정; 근거는 저장소의 site/README.md "검색 노출").
 #
-# 라이브 robots.txt는 이 파일과 바이트 단위로 같다(2026-10-18 실측). Cloudflare가 앞에 관리형 문구를
+# 라이브 robots.txt는 이 파일과 바이트 단위로 같다. Cloudflare가 앞에 관리형 문구를
 # 붙이는 것은 대시보드의 AI 봇 정책(Bot Preference Sync)을 켤 때다 — 켜면 바이트가 달라진다.
 #
-# Sitemap 줄은 tests/release/test_site_seo.py가 게시 산출물과 맞춰 본다.
+# 사이트맵은 Docusaurus가 언어마다 만든다(루트 + 각 언어 접두사). 이 파일은 site/ 원본이고
+# build-site.sh가 빌드 결과 루트에 복사한다.
 
 User-agent: *
 Allow: /
 
 Sitemap: https://sogon.dev/sitemap.xml
-Sitemap: https://sogon.dev/guide/sitemap.xml
-Sitemap: https://sogon.dev/guide/en/sitemap.xml
+Sitemap: https://sogon.dev/en/sitemap.xml
+Sitemap: https://sogon.dev/ja/sitemap.xml
+Sitemap: https://sogon.dev/zh-hans/sitemap.xml
+Sitemap: https://sogon.dev/zh-hant/sitemap.xml
+Sitemap: https://sogon.dev/es/sitemap.xml
+Sitemap: https://sogon.dev/fr/sitemap.xml
+Sitemap: https://sogon.dev/de/sitemap.xml
+Sitemap: https://sogon.dev/it/sitemap.xml
+Sitemap: https://sogon.dev/pt/sitemap.xml
