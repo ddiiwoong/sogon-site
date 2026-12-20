@@ -15,6 +15,59 @@
     <description>Sogon 업데이트 피드</description>
     <language>ko</language>
     <item>
+      <title>0.37.0</title>
+      <pubDate>Sun, 20 Dec 2026 21:41:01 +0900</pubDate>
+      <sparkle:version>85</sparkle:version>
+      <sparkle:shortVersionString>0.37.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/ddiiwoong/sogon-site/releases/tag/v0.37.0</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[
+<style>
+body { margin: 0; padding: 0; line-height: 1.55; }
+h1, h2, h3 { line-height: 1.3; margin: 1.1em 0 0.45em; }
+h1 { font-size: 1.35em; }
+h2 { font-size: 1.15em; }
+h3 { font-size: 1.02em; }
+h2:first-child, h3:first-child, p:first-child { margin-top: 0; }
+p { margin: 0.55em 0; }
+ul { margin: 0.5em 0; padding-left: 1.3em; }
+li { margin: 0.25em 0; }
+code { font-family: ui-monospace, Menlo, monospace; font-size: 0.92em; padding: 0.1em 0.3em; border-radius: 3px; }
+pre { font-family: ui-monospace, Menlo, monospace; font-size: 0.92em; padding: 0.6em 0.8em; border-radius: 4px; overflow-x: auto; }
+pre code { padding: 0; background: none; }
+blockquote { margin: 0.6em 0; padding: 0.1em 0 0.1em 0.8em; border-left: 3px solid currentColor; }
+table { border-collapse: collapse; margin: 0.7em 0; width: 100%; }
+th, td { text-align: left; padding: 0.35em 0.6em; border-bottom: 1px solid currentColor; vertical-align: top; }
+th { font-weight: 600; }
+hr { border: 0; border-top: 1px solid currentColor; margin: 1.2em 0; }
+code, pre { background: rgba(127, 127, 127, 0.18); }
+@media (prefers-color-scheme: dark) {
+  html { color-scheme: dark; color: #ffffff; }
+  a { color: #419CFF; }
+}
+@supports (color: color-mix(in srgb, currentColor 20%, transparent)) {
+  th, td, hr { border-color: color-mix(in srgb, currentColor 22%, transparent); }
+  blockquote { border-left-color: color-mix(in srgb, currentColor 35%, transparent); }
+}
+</style>
+<h2>전사 언어에 이탈리아어와 중국어(번체)</h2>
+<p>설정 → 일반 → 입력 → <code>전사 언어</code>에서 <strong>이탈리아어</strong>와 <strong>중국어(번체)</strong>를 고를 수 있습니다. 이제 전사 언어는 한국어, 영어, 일본어, 중국어(간체·번체), 스페인어, 프랑스어, 독일어, 이탈리아어, 포르투갈어, 이렇게 10개입니다.</p>
+<ul><li>원래 있던 "중국어"는 "중국어(간체)"로 이름만 바뀌었습니다. 이미 골라 둔 설정은 그대로입니다.</li><li>중국어(번체)를 고르면 Apple 음성 인식과 AWS Transcribe는 처음부터 번체(<code>zh-TW</code>)로 전사합니다. WhisperKit·Groq·MLX Audio·Cohere Transcribe는 간체와 번체를 따로 고를 수 없어서, 중국어로 전사한 뒤 간체 글자를 번체로 바꿉니다. 글자만 바꾸기 때문에 대만에서 쓰는 단어(예: 軟件 → 軟體)로는 바뀌지 않습니다.</li></ul>
+<p>언어마다 샘플 음성을 하나씩 두고 Apple 음성 인식, WhisperKit, Cohere Transcribe, MLX Audio, Groq로 전사해 원문과 견줬습니다. 띄어쓰기와 문장 부호를 빼고 견주었을 때 다섯 엔진 모두 10개 언어에서 틀린 글자가 없었습니다.</p>
+<h2>Apple 음성 인식에서 언어를 여러 개 바꿔 쓸 때 멈추던 문제</h2>
+<p>Apple 음성 인식은 앱 하나가 한 번에 준비해 둘 수 있는 언어가 다섯 개로 정해져 있습니다. 전사 언어를 바꿔 가며 여섯 번째 언어를 쓰면 <code>Too many allocated locales</code>가 나오며 전사가 되지 않았습니다.</p>
+<ul><li>이제 다섯 개가 찼으면 가장 오래 안 쓴 언어 하나를 내려놓고 새 언어를 준비합니다. 다시 그 언어로 돌아가면 그때 다시 준비합니다.</li></ul>
+<h2>랜딩 페이지와 설명서</h2>
+<ul><li><a href="https://sogon.dev/">sogon.dev</a> 소개 페이지를 10개 언어로 볼 수 있습니다. 위쪽 언어 메뉴에서 고릅니다.</li><li>설명서의 언어 메뉴를 위쪽 막대 맨 오른쪽으로 옮겼습니다.</li></ul>
+<h2>아이폰 앱</h2>
+<p>아이폰에서 녹음해 이 Mac으로 보내는 <strong>소곤 녹음기</strong>는 <a href="https://testflight.apple.com/join/TTRpgJvg">TestFlight 베타 참여</a>에서 받습니다.</p>
+]]></description>
+      <enclosure url="https://github.com/ddiiwoong/sogon-site/releases/download/v0.37.0/Sogon.dmg"
+                 length="27538724"
+                 type="application/octet-stream"
+                 sparkle:edSignature="d8BidTsP77Mo/RYq+g5to2u4huwvlWUua4Yw0d/UhwtxuZiVxZG7oXIICM+2/tNR+H1vedoww6EYpVC6r++ADQ==" />
+    </item>
+    <item>
       <title>0.36.1</title>
       <pubDate>Mon, 14 Dec 2026 22:44:08 +0900</pubDate>
       <sparkle:version>84</sparkle:version>
@@ -54,7 +107,7 @@ code, pre { background: rgba(127, 127, 127, 0.18); }
 <p>Cohere Transcribe 모델을 처음 받을 때 <code>Cohere 모델 파일을 받지 못했습니다 (HTTP 503): coremldata.bin</code>이 나오며 멈출 수 있었습니다. Hugging Face 서버가 잠시 응답하지 않을 때 파일 하나라도 실패하면 받기 전체를 그만뒀기 때문입니다.</p>
 <ul><li>이제 서버가 잠시 응답하지 않거나 연결이 끊기면 그 파일을 2초, 5초, 15초 뒤에 다시 받습니다. 서버가 기다릴 시간을 알려 주면 그 시간만큼 기다립니다(최대 60초).</li><li>그래도 받지 못하면 어느 파일인지 경로로 알려 줍니다(<code>Decoder8.mlmodelc/analytics/coremldata.bin</code>처럼). 모델 탭에서 <code>다시 시도</code>를 누르면 이미 받은 파일은 그대로 두고 나머지만 받습니다.</li></ul>
 <h2>아이폰 앱</h2>
-<p>아이폰에서 녹음해 이 Mac으로 보내는 <strong>소곤 녹음기</strong>는 <a href="https://apps.apple.com/kr/app/id6843682568">App Store</a>에서 받습니다.</p>
+<p>아이폰에서 녹음해 이 Mac으로 보내는 <strong>소곤 녹음기</strong>는 <a href="https://testflight.apple.com/join/TTRpgJvg">TestFlight 베타 참여</a>에서 받습니다.</p>
 ]]></description>
       <enclosure url="https://github.com/ddiiwoong/sogon-site/releases/download/v0.36.1/Sogon.dmg"
                  length="26059220"
