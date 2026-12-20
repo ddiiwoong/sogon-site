@@ -11,6 +11,14 @@
 <link rel="canonical" href="https://sogon.dev/en.html">
 <link rel="alternate" hreflang="ko" href="https://sogon.dev/">
 <link rel="alternate" hreflang="en" href="https://sogon.dev/en.html">
+<link rel="alternate" hreflang="ja" href="https://sogon.dev/ja.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://sogon.dev/zh-hans.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://sogon.dev/zh-hant.html">
+<link rel="alternate" hreflang="es" href="https://sogon.dev/es.html">
+<link rel="alternate" hreflang="fr" href="https://sogon.dev/fr.html">
+<link rel="alternate" hreflang="de" href="https://sogon.dev/de.html">
+<link rel="alternate" hreflang="it" href="https://sogon.dev/it.html">
+<link rel="alternate" hreflang="pt" href="https://sogon.dev/pt.html">
 <link rel="alternate" hreflang="x-default" href="https://sogon.dev/en.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Sogon">
@@ -23,6 +31,14 @@
 <meta property="og:image:alt" content="The Sogon app icon with the line: Speak and it lands at your cursor.">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="pt_BR">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
 {
@@ -45,9 +61,30 @@
 
 <div class="wrap">
   <nav class="lang">
-    <a href="index.html">한국어</a>
-    <span aria-hidden="true">·</span>
-    <a href="en.html" aria-current="page">English</a>
+    <select aria-label="Language" onchange="location.href=this.value">
+      <option value="index.html">한국어</option>
+      <option value="en.html" selected>English</option>
+      <option value="ja.html">日本語</option>
+      <option value="zh-hans.html">简体中文</option>
+      <option value="zh-hant.html">繁體中文</option>
+      <option value="es.html">Español</option>
+      <option value="fr.html">Français</option>
+      <option value="de.html">Deutsch</option>
+      <option value="it.html">Italiano</option>
+      <option value="pt.html">Português</option>
+    </select>
+    <noscript>
+      <a href="index.html">한국어</a>
+      <a href="en.html" aria-current="page">English</a>
+      <a href="ja.html">日本語</a>
+      <a href="zh-hans.html">简体中文</a>
+      <a href="zh-hant.html">繁體中文</a>
+      <a href="es.html">Español</a>
+      <a href="fr.html">Français</a>
+      <a href="de.html">Deutsch</a>
+      <a href="it.html">Italiano</a>
+      <a href="pt.html">Português</a>
+    </noscript>
     <span aria-hidden="true">·</span>
     <a href="guide/en/">User guide</a>
     <span aria-hidden="true">·</span>
@@ -64,7 +101,7 @@
     <p class="tagline">Speak and it lands at your cursor.</p>
     <p class="sub">A macOS menu-bar dictation app. Hold the global shortcut and talk; Sogon transcribes it, optionally cleans it up with an LLM, and puts it where your cursor was when you started.</p>
     <div class="badges">
-      <span class="badge">v0.36.1</span>
+      <span class="badge">v0.37.0</span>
       <span class="badge">macOS 14+</span>
       <span class="badge">Apple Silicon</span>
     </div>
@@ -78,28 +115,6 @@
     </div>
   </div>
 </header>
-
-<section>
-  <div class="wrap">
-    <h2>Sogon Recorder for iPhone</h2>
-    <p class="lead">Now available on the App Store. Triple-tap to record on your iPhone, dictate with the Sogon keyboard, and send recordings to this Mac through iCloud Drive.</p>
-    <div class="grid">
-      <div class="card">
-        <h3>Triple-tap to record</h3>
-        <p>Recording continues with the screen off, with elapsed time on the Dynamic Island and Lock Screen. Press and hold for 1.5 seconds to stop.</p>
-      </div>
-      <div class="card">
-        <h3>Sogon keyboard</h3>
-        <p>Speak into any app and insert the text as-is, corrected, or rewritten.</p>
-      </div>
-      <div class="card">
-        <h3>Works with your Mac</h3>
-        <p>Your draft transcript and recording travel through iCloud Drive to Sogon on this Mac.</p>
-      </div>
-    </div>
-    <p style="margin:16px 0 0"><a href="https://apps.apple.com/app/id6843682568">Download Sogon Recorder on the App Store</a> · iOS 26+</p>
-  </div>
-</section>
 
 <section>
   <div class="wrap">
@@ -193,7 +208,7 @@
 <section>
   <div class="wrap">
     <h2>Install</h2>
-    <p style="margin:0 0 12px">This is a public release, so there is no sign-in. Grab <code>Sogon.dmg</code> from the <a href="https://github.com/ddiiwoong/sogon-site/releases/tag/v0.36.1">v0.36.1 release</a>, open it, and drag <code>Sogon.app</code> into <code>/Applications</code>. The build is signed with a Developer ID and notarized by Apple, so Gatekeeper lets it open without a warning. The <a href="guide/en/">user guide</a> covers permissions and your first dictation in order.</p>
+    <p style="margin:0 0 12px">This is a public release, so there is no sign-in. Grab <code>Sogon.dmg</code> from the <a href="https://github.com/ddiiwoong/sogon-site/releases/tag/v0.37.0">v0.37.0 release</a>, open it, and drag <code>Sogon.app</code> into <code>/Applications</code>. The build is signed with a Developer ID and notarized by Apple, so Gatekeeper lets it open without a warning. The <a href="guide/en/">user guide</a> covers permissions and your first dictation in order.</p>
     <p style="margin:0 0 12px">On Homebrew it is one line: <code>brew install --cask ddiiwoong/tap/sogon</code>. After that Sogon updates itself, so you will not need <code>brew upgrade</code>.</p>
     <table>
       <tr><th>Item</th><th>Requirement</th></tr>
@@ -292,7 +307,7 @@
 
 <footer>
   <div class="wrap" style="display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;width:100%">
-    <span>Sogon v0.36.1 · macOS 14+ · Apple Silicon</span>
+    <span>Sogon v0.37.0 · macOS 14+ · Apple Silicon</span>
     <span>
       <a href="guide/en/">User guide</a> ·
       <a href="architecture-en.html">Architecture</a> ·

@@ -11,6 +11,14 @@
 <link rel="canonical" href="https://sogon.dev/">
 <link rel="alternate" hreflang="ko" href="https://sogon.dev/">
 <link rel="alternate" hreflang="en" href="https://sogon.dev/en.html">
+<link rel="alternate" hreflang="ja" href="https://sogon.dev/ja.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://sogon.dev/zh-hans.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://sogon.dev/zh-hant.html">
+<link rel="alternate" hreflang="es" href="https://sogon.dev/es.html">
+<link rel="alternate" hreflang="fr" href="https://sogon.dev/fr.html">
+<link rel="alternate" hreflang="de" href="https://sogon.dev/de.html">
+<link rel="alternate" hreflang="it" href="https://sogon.dev/it.html">
+<link rel="alternate" hreflang="pt" href="https://sogon.dev/pt.html">
 <link rel="alternate" hreflang="x-default" href="https://sogon.dev/en.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Sogon">
@@ -23,6 +31,14 @@
 <meta property="og:image:alt" content="Sogon 앱 아이콘과 문구: 말하면 커서에 들어갑니다.">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="pt_BR">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
 {
@@ -57,9 +73,30 @@
 
 <div class="wrap">
   <nav class="lang">
-    <a href="index.html" aria-current="page">한국어</a>
-    <span aria-hidden="true">·</span>
-    <a href="en.html">English</a>
+    <select aria-label="언어" onchange="location.href=this.value">
+      <option value="index.html" selected>한국어</option>
+      <option value="en.html">English</option>
+      <option value="ja.html">日本語</option>
+      <option value="zh-hans.html">简体中文</option>
+      <option value="zh-hant.html">繁體中文</option>
+      <option value="es.html">Español</option>
+      <option value="fr.html">Français</option>
+      <option value="de.html">Deutsch</option>
+      <option value="it.html">Italiano</option>
+      <option value="pt.html">Português</option>
+    </select>
+    <noscript>
+      <a href="index.html" aria-current="page">한국어</a>
+      <a href="en.html">English</a>
+      <a href="ja.html">日本語</a>
+      <a href="zh-hans.html">简体中文</a>
+      <a href="zh-hant.html">繁體中文</a>
+      <a href="es.html">Español</a>
+      <a href="fr.html">Français</a>
+      <a href="de.html">Deutsch</a>
+      <a href="it.html">Italiano</a>
+      <a href="pt.html">Português</a>
+    </noscript>
     <span aria-hidden="true">·</span>
     <a href="guide/">사용 설명서</a>
     <span aria-hidden="true">·</span>
@@ -76,7 +113,7 @@
     <p class="tagline">말하면 커서에 들어갑니다.</p>
     <p class="sub">메뉴 바에 상주하는 macOS 받아쓰기 앱입니다. 전역 단축키를 누른 채 말하면 전사하고, 원하면 LLM으로 다듬어 녹음을 시작할 때 커서가 있던 자리에 넣습니다.</p>
     <div class="badges">
-      <span class="badge">v0.36.1</span>
+      <span class="badge">v0.37.0</span>
       <span class="badge">macOS 14+</span>
       <span class="badge">Apple Silicon</span>
     </div>
@@ -90,28 +127,6 @@
     </div>
   </div>
 </header>
-
-<section>
-  <div class="wrap">
-    <h2>아이폰 앱 소곤 녹음기</h2>
-    <p class="lead">App Store에 정식 출시했습니다. 아이폰에서 세 번 두드려 녹음하고, 소곤 키보드로 받아쓰고, 녹음은 iCloud Drive를 거쳐 이 Mac으로 보냅니다.</p>
-    <div class="grid">
-      <div class="card">
-        <h3>세 번 두드려 녹음</h3>
-        <p>화면을 꺼도 녹음이 이어지고, 다이내믹 아일랜드와 잠금 화면에서 시간을 봅니다. 멈출 때는 1.5초 꾹 누릅니다.</p>
-      </div>
-      <div class="card">
-        <h3>소곤 키보드</h3>
-        <p>다른 앱에서 말로 글을 쓰고, 그대로 넣거나 교정·요약해서 넣습니다.</p>
-      </div>
-      <div class="card">
-        <h3>Mac과 이어집니다</h3>
-        <p>아이폰에서 만든 초벌 전사와 녹음이 같은 iCloud Drive를 통해 이 Mac의 소곤으로 옵니다.</p>
-      </div>
-    </div>
-    <p style="margin:16px 0 0"><a href="https://apps.apple.com/kr/app/id6843682568">App Store에서 소곤 녹음기 받기</a> · iOS 26 이상</p>
-  </div>
-</section>
 
 <section>
   <div class="wrap">
@@ -205,7 +220,7 @@
 <section>
   <div class="wrap">
     <h2>설치</h2>
-    <p style="margin:0 0 12px">공개 릴리스라 로그인 없이 받습니다. <a href="https://github.com/ddiiwoong/sogon-site/releases/tag/v0.36.1">v0.36.1 릴리스</a>에서 <code>Sogon.dmg</code>를 받아 열고 <code>Sogon.app</code>을 <code>/Applications</code>로 옮깁니다. Developer ID로 서명하고 Apple 공증을 마친 빌드라 Gatekeeper 경고가 뜨지 않습니다. 권한 설정과 첫 받아쓰기는 <a href="guide/">사용 설명서</a>에 순서대로 적어 두었습니다.</p>
+    <p style="margin:0 0 12px">공개 릴리스라 로그인 없이 받습니다. <a href="https://github.com/ddiiwoong/sogon-site/releases/tag/v0.37.0">v0.37.0 릴리스</a>에서 <code>Sogon.dmg</code>를 받아 열고 <code>Sogon.app</code>을 <code>/Applications</code>로 옮깁니다. Developer ID로 서명하고 Apple 공증을 마친 빌드라 Gatekeeper 경고가 뜨지 않습니다. 권한 설정과 첫 받아쓰기는 <a href="guide/">사용 설명서</a>에 순서대로 적어 두었습니다.</p>
     <p style="margin:0 0 12px">Homebrew를 쓴다면 <code>brew install --cask ddiiwoong/tap/sogon</code> 한 줄입니다. 그다음부터는 Sogon이 직접 업데이트를 받으므로 <code>brew upgrade</code>는 필요하지 않습니다.</p>
     <table>
       <tr><th>항목</th><th>요구</th></tr>
@@ -304,7 +319,7 @@
 
 <footer>
   <div class="wrap" style="display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;width:100%">
-    <span>Sogon v0.36.1 · macOS 14+ · Apple Silicon</span>
+    <span>Sogon v0.37.0 · macOS 14+ · Apple Silicon</span>
     <span>
       <a href="guide/">사용 설명서</a> ·
       <a href="architecture.html">구성</a> ·

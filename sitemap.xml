@@ -10,6 +10,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://sogon.dev/</loc></url>
   <url><loc>https://sogon.dev/en.html</loc></url>
+  <url><loc>https://sogon.dev/ja.html</loc></url>
+  <url><loc>https://sogon.dev/zh-hans.html</loc></url>
+  <url><loc>https://sogon.dev/zh-hant.html</loc></url>
+  <url><loc>https://sogon.dev/es.html</loc></url>
+  <url><loc>https://sogon.dev/fr.html</loc></url>
+  <url><loc>https://sogon.dev/de.html</loc></url>
+  <url><loc>https://sogon.dev/it.html</loc></url>
+  <url><loc>https://sogon.dev/pt.html</loc></url>
   <url><loc>https://sogon.dev/architecture.html</loc></url>
   <url><loc>https://sogon.dev/architecture-en.html</loc></url>
 </urlset>

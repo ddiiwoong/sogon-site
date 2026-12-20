@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sogon | Ditado no macOS que digita onde o cursor estava</title>
+<meta name="description" content="Um app de ditado na barra de menus do macOS. Segure um atalho, fale, e o texto entra onde você estava digitando. Ele também traduz o texto selecionado e transforma reuniões em atas.">
+<!-- 검색·공유 메타데이터. 주소는 전부 절대 URL이다(검색 엔진과 공유 카드가 상대 주소를 풀지 않는다).
+     판 번호를 넣지 않는다 — stamp_version.py가 고치지 않는 자리라 판올림마다 낡는다.
+     tests/release/test_site_seo.py가 정합(자기 주소·짝 언어·게시 목록)을 잠근다. -->
+<link rel="canonical" href="https://sogon.dev/pt.html">
+<link rel="alternate" hreflang="ko" href="https://sogon.dev/">
+<link rel="alternate" hreflang="en" href="https://sogon.dev/en.html">
+<link rel="alternate" hreflang="ja" href="https://sogon.dev/ja.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://sogon.dev/zh-hans.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://sogon.dev/zh-hant.html">
+<link rel="alternate" hreflang="es" href="https://sogon.dev/es.html">
+<link rel="alternate" hreflang="fr" href="https://sogon.dev/fr.html">
+<link rel="alternate" hreflang="de" href="https://sogon.dev/de.html">
+<link rel="alternate" hreflang="it" href="https://sogon.dev/it.html">
+<link rel="alternate" hreflang="pt" href="https://sogon.dev/pt.html">
+<link rel="alternate" hreflang="x-default" href="https://sogon.dev/en.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sogon">
+<meta property="og:url" content="https://sogon.dev/pt.html">
+<meta property="og:title" content="Sogon | Ditado no macOS que digita onde o cursor estava">
+<meta property="og:description" content="Um app de ditado na barra de menus do macOS. Segure um atalho, fale, e o texto entra onde você estava digitando. Ele também traduz o texto selecionado e transforma reuniões em atas.">
+<meta property="og:image" content="https://sogon.dev/og-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="O ícone do app Sogon com a frase: Fale e o texto aparece onde está o cursor.">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="it_IT">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Sogon",
+  "description": "Um app de ditado na barra de menus do macOS. Segure um atalho, fale, e o texto entra onde você estava digitando. Ele também traduz o texto selecionado e transforma reuniões em atas.",
+  "url": "https://sogon.dev/pt.html",
+  "image": "https://sogon.dev/icon.png",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "macOS 14+",
+  "processorRequirements": "Apple Silicon",
+  "downloadUrl": "https://github.com/ddiiwoong/sogon-site/releases/latest"
+}
+</script>
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="wrap">
+  <nav class="lang">
+    <select aria-label="Idioma" onchange="location.href=this.value">
+      <option value="index.html">한국어</option>
+      <option value="en.html">English</option>
+      <option value="ja.html">日本語</option>
+      <option value="zh-hans.html">简体中文</option>
+      <option value="zh-hant.html">繁體中文</option>
+      <option value="es.html">Español</option>
+      <option value="fr.html">Français</option>
+      <option value="de.html">Deutsch</option>
+      <option value="it.html">Italiano</option>
+      <option value="pt.html" selected>Português</option>
+    </select>
+    <noscript>
+      <a href="index.html">한국어</a>
+      <a href="en.html">English</a>
+      <a href="ja.html">日本語</a>
+      <a href="zh-hans.html">简体中文</a>
+      <a href="zh-hant.html">繁體中文</a>
+      <a href="es.html">Español</a>
+      <a href="fr.html">Français</a>
+      <a href="de.html">Deutsch</a>
+      <a href="it.html">Italiano</a>
+      <a href="pt.html" aria-current="page">Português</a>
+    </noscript>
+    <span aria-hidden="true">·</span>
+    <a href="guide/en/">Guia do usuário (EN)</a>
+    <span aria-hidden="true">·</span>
+    <a href="architecture-en.html">Arquitetura (EN)</a>
+    <span aria-hidden="true">·</span>
+    <a href="https://github.com/ddiiwoong/sogon-site/issues">Suporte</a>
+  </nav>
+</div>
+
+<header class="hero">
+  <div class="wrap">
+    <img class="icon" src="icon.png" alt="Ícone do app Sogon">
+    <h1>Sogon</h1>
+    <p class="tagline">Fale e o texto aparece onde está o cursor.</p>
+    <p class="sub">Um app de ditado na barra de menus do macOS. Segure o atalho global e fale; o Sogon transcreve, opcionalmente limpa o texto com um LLM e o coloca onde o cursor estava quando você começou.</p>
+    <div class="badges">
+      <span class="badge">v0.37.0</span>
+      <span class="badge">macOS 14+</span>
+      <span class="badge">Apple Silicon</span>
+    </div>
+    <div class="hero-install">
+      <div class="cmd-row">
+        <code class="cmd" id="install-cmd">brew install --cask ddiiwoong/tap/sogon</code>
+        <button class="copy-btn" type="button" data-copy="install-cmd"
+                data-copied="Copiado" data-failed="Pressione ⌘C" aria-live="polite" hidden>Copiar</button>
+      </div>
+      <p class="hero-install-alt">Não usa Homebrew? Baixe <code>Sogon.dmg</code> na <a href="https://github.com/ddiiwoong/sogon-site/releases">versão mais recente</a>. É uma versão pública, então não precisa fazer login.</p>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>Ditado</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Onde o cursor estava</h3>
+        <p>O Sogon registra onde estava o foco quando você começou e volta para lá antes de digitar. Editores como Kiro e VS Code recuperam o foco de entrada. Conceda a permissão de Automação e ele também encontra a guia e o campo do Chrome, ou a sessão do iTerm2, até a janela e o painel do tmux.</p>
+      </div>
+      <div class="card">
+        <h3>Na ordem em que você falou</h3>
+        <p>Comece a próxima gravação enquanto a anterior ainda está sendo corrigida. Transcrição e correção se sobrepõem, mas o texto chega ao cursor na ordem.</p>
+      </div>
+      <div class="card">
+        <h3>Local por padrão</h3>
+        <p>O MLX Audio ou o WhisperKit faz o reconhecimento de fala neste Mac. A correção por LLM usa <code>None</code> por padrão, e um provedor de nuvem só é usado se você escolher um.</p>
+      </div>
+      <div class="card">
+        <h3>Corrija sem falar</h3>
+        <p>Digite ou cole na janela <code>⌃⇧T</code> e o texto é corrigido e enviado ao cursor. Você também pode ditar nessa janela, ajustar à mão e enviar.</p>
+      </div>
+      <div class="card">
+        <h3>Dicionário de palavras</h3>
+        <p>Cadastre uma correspondência como <code>스텝 펑션 → Step Functions</code> e ela é aplicada logo após a transcrição, sem LLM. Há um dicionário incluído com 142 termos de computação em nuvem e TI, em 18 tópicos.</p>
+      </div>
+      <div class="card">
+        <h3>Cancelar</h3>
+        <p>Pressione <code>⌃⇧⌫</code> durante a gravação ou a transcrição e nada será digitado. <code>esc</code> não é usado para cancelar, porque outros apps precisam dele.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Texto selecionado e a sua tela</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Pressione <code>⌘C</code> duas vezes para traduzir</h3>
+        <p>Selecione o texto e pressione <code>⌘C</code> duas vezes rapidamente. Coreano vira inglês, inglês vira coreano, com a tradução ao lado do original. O mecanismo padrão é o Apple Translation, que funciona neste Mac. Ele observa cada <code>⌘C</code>, por isso vem desativado.</p>
+      </div>
+      <div class="card">
+        <h3>Grade de ações de <code>⌃⇧C</code></h3>
+        <p>Uma tecla aplica correção, estruturação, tradução, conversão de maiúsculas e minúsculas, envio ao Apple Notes ou consulta a um CLI na seleção. As reescritas aparecem antes de qualquer substituição.</p>
+      </div>
+      <div class="card">
+        <h3>Trechos de <code>⌃⇧V</code></h3>
+        <p>Salve os textos que você redigita o tempo todo, como um número de conta, um endereço ou uma assinatura em inglês, e insira pelo nome. Os trechos entram exatamente como foram salvos, sem correção.</p>
+      </div>
+      <div class="card">
+        <h3><code>⌃⇧S</code> para perguntar sobre a tela</h3>
+        <p>Capture parte da tela e diga a sua pergunta. A imagem vai primeiro para o seu agente ou para a caixa de conversa, e depois o texto corrigido. Vem desativado.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Gravação de reuniões</h2>
+    <p class="lead">Separada do ditado, uma sessão grava por até 3 horas. O padrão é gravar primeiro e transcrever quando a reunião terminar.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Transcreva depois</h3>
+        <p>O áudio fica guardado, então a transcrição não deixa seu Mac lento durante a chamada. Você pode transcrever o mesmo áudio de novo mais tarde, com um modelo melhor.</p>
+      </div>
+      <div class="card">
+        <h3>Ata e transcrição na íntegra</h3>
+        <p>Uma sessão gera uma ata com resumo, decisões e itens de ação e, separadamente, uma transcrição na íntegra, sem resumo. Exporte qualquer um como <code>.txt</code> ou <code>.md</code>, ou envie para o Apple Notes.</p>
+      </div>
+      <div class="card">
+        <h3>Microfone e áudio do sistema</h3>
+        <p>Sua voz e o outro lado da chamada ficam em faixas separadas. Quando os dois são capturados, a transcrição vem identificada como <code>[마이크]</code> (microfone) e <code>[시스템 오디오]</code> (áudio do sistema).</p>
+      </div>
+      <div class="card">
+        <h3>Separação de falantes</h3>
+        <p>No macOS 26 e posteriores, isso acontece no seu Mac. Com o AWS Transcribe ativado, ele distingue até 30 pessoas, e você pode nomear cada falante.</p>
+      </div>
+      <div class="card">
+        <h3>Gravações que você já tem</h3>
+        <p>Importe até 20 arquivos de uma vez, em 9 formatos, incluindo mp3, m4a, wav, mp4 e mov, transcritos do mesmo jeito que uma sessão de reunião.</p>
+      </div>
+      <div class="card">
+        <h3>Dite enquanto grava</h3>
+        <p>Pressione <code>⌃⇧D</code> no meio da sessão para acrescentar um ditado. A reunião continua sendo gravada e só o texto ditado vai para o cursor.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Instalação</h2>
+    <p style="margin:0 0 12px">Esta é uma versão pública, então não precisa fazer login. Baixe <code>Sogon.dmg</code> da <a href="https://github.com/ddiiwoong/sogon-site/releases/tag/v0.37.0">v0.37.0, a versão mais recente</a>, abra e arraste <code>Sogon.app</code> para <code>/Applications</code>. O app é assinado com um Developer ID e notarizado pela Apple, então o Gatekeeper permite abri-lo sem aviso. O <a href="guide/en/">guia do usuário</a> explica as permissões e o primeiro ditado, passo a passo.</p>
+    <p style="margin:0 0 12px">No Homebrew, é uma linha: <code>brew install --cask ddiiwoong/tap/sogon</code>. Depois disso, o Sogon se atualiza sozinho, e você não vai precisar de <code>brew upgrade</code>.</p>
+    <table>
+      <tr><th>Recurso</th><th>Requisito</th></tr>
+      <tr><td>macOS</td><td>14 (Sonoma) ou posterior</td></tr>
+      <tr><td>Processador</td><td>Somente Apple Silicon (arm64)</td></tr>
+      <tr><td>Permissões</td><td>Microfone · Acessibilidade (atalhos e colagem) · Gravação de Tela (só para áudio do sistema)</td></tr>
+      <tr><td>Atualizações</td><td>A verificação é feita ao abrir o app. Quando existe uma versão nova, uma janela aparece; com um clique, ela instala e reabre o app.</td></tr>
+    </table>
+    <p style="color:var(--text-dim);font-size:15px;margin:20px 0 0">
+      O Sogon nunca pede uma permissão por conta própria. A caixa de diálogo do sistema só aparece quando você pressiona um botão de permissão nos controles rápidos ou nos Ajustes.
+    </p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Como usar</h2>
+    <table>
+      <tr><th>Para</th><th>Faça isto</th></tr>
+      <tr><td>Ditar</td><td>Segure <code>⌃⇧R</code>, fale e solte</td></tr>
+      <tr><td>Corrija sem falar</td><td><code>⌃⇧T</code></td></tr>
+      <tr><td>Traduzir uma seleção</td><td><code>⌘C</code> duas vezes (depois de ativar nos Ajustes)</td></tr>
+      <tr><td>Agir sobre uma seleção</td><td><code>⌃⇧C</code></td></tr>
+      <tr><td>Inserir uma frase salva</td><td><code>⌃⇧V</code></td></tr>
+      <tr><td>Gravar uma reunião</td><td>Ícone da barra de menus → <code>Start Recording (transcribe later)</code></td></tr>
+      <tr><td>Cancelar</td><td><code>⌃⇧⌫</code></td></tr>
+      <tr><td>Ver resultados</td><td>Ajustes → Histórico</td></tr>
+    </table>
+    <div class="note" style="margin-top:20px">
+      Durante a gravação de uma reunião, <code>Stop Recording</code> nos controles rápidos encerra a sessão. Para terminar só o ditado, pressione <code>⌃⇧D</code> de novo. Não dá para iniciar uma sessão enquanto você dita, então comece pela sessão.
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Mecanismos</h2>
+    <p class="lead">Os mecanismos de transcrição e correção mudam sem reiniciar o app.</p>
+    <table>
+      <tr><th>Etapa</th><th>Opções</th></tr>
+      <tr><td>Transcrição (STT)</td><td>MLX Audio (no Mac) · WhisperKit (no Mac, CoreML/ANE) · Groq Cloud</td></tr>
+      <tr><td>Correção e tradução (LLM)</td><td>Nenhum (padrão) · Amazon Bedrock (Nova, Claude) · Anthropic Claude · Google Gemini · OpenAI · Groq · MLX local</td></tr>
+      <tr><td>Modo de correção</td><td>Padrão · Remoção de Vícios de Linguagem · Estruturado · Personalizado (modelo de prompt)</td></tr>
+      <tr><td>Falantes da reunião</td><td>No seu Mac (macOS 26+) · AWS Transcribe (opcional)</td></tr>
+    </table>
+    <p style="color:var(--text-dim);font-size:15px;margin:20px 0 0">
+      Nos modos Padrão e Remoção de Vícios de Linguagem, a correção que muda mais da metade das palavras é descartada, e o original entra no lugar.
+    </p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Arquitetura</h2>
+    <p class="lead">Como o app é montado, publicado em um diagrama: as camadas, o sentido do fluxo das chamadas, onde o estado se concentra e quais pontos de encaixe são protocolos que você pode trocar.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>O que ele cobre</h3>
+        <p>O estado vive só em <code>AppState</code> e cada superfície o observa · <code>RecordingCoordinator</code> orquestra o fluxo · tudo o que pode ser trocado é um protocolo. As regras de isolamento e o que os modelos puros guardam estão escritos ao lado.</p>
+      </div>
+      <div class="card">
+        <h3>O código-fonte do app não é público</h3>
+        <p>O diagrama traz estrutura e regras, não código-fonte. O que você precisa para usar o Sogon está no <a href="guide/en/">guia</a>; este documento é para quando você quiser saber o que acontece por dentro.</p>
+      </div>
+    </div>
+    <div class="cta">
+      <a class="btn btn-primary" href="architecture-en.html">Abrir o diagrama de arquitetura</a>
+      <a class="btn" href="guide/en/">Guia</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Suporte</h2>
+    <p class="lead">Erros, falhas e pedidos de recursos devem ser relatados no GitHub. Você só precisa de uma conta no GitHub; não há mais nada para cadastrar.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>O que incluir</h3>
+        <p>Sua versão do macOS e a versão do Sogon (no rodapé dos Ajustes), o caminho até o problema e o que você esperava versus o que aconteceu. Você não precisa incluir nenhum texto ditado nem conteúdo de reuniões.</p>
+      </div>
+      <div class="card">
+        <h3>Diagnóstico</h3>
+        <p>Para qualquer coisa reproduzível, anexar um arquivo de diagnóstico é bem mais rápido. Ative <code>Record debug log</code> em Ajustes → Geral → Diagnóstico, reproduza o problema uma vez e exporte. Textos ditados e traduzidos nunca entram nele. O passo a passo está em <a href="guide/en/docs/troubleshooting/diagnostics/">Envio de diagnóstico</a>.</p>
+      </div>
+    </div>
+    <div class="cta">
+      <a class="btn btn-primary" href="https://github.com/ddiiwoong/sogon-site/issues/new">Relatar um problema</a>
+      <a class="btn" href="https://github.com/ddiiwoong/sogon-site/issues">Ver problemas em aberto</a>
+    </div>
+    <p style="color:var(--text-dim);font-size:15px;margin:20px 0 0">
+      Os relatos são públicos, então deixe de fora qualquer coisa que você não possa compartilhar. A <a href="guide/en/docs/troubleshooting/">solução de problemas</a> trata primeiro dos sintomas mais comuns.
+    </p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap" style="display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;width:100%">
+    <span>Sogon v0.37.0 · macOS 14+ · Apple Silicon</span>
+    <span>
+      <a href="guide/en/">Guia do usuário</a> · <a href="architecture-en.html">Arquitetura</a> · <a href="https://github.com/ddiiwoong/sogon-site/issues">Suporte</a> · <a href="https://github.com/ddiiwoong/sogon-site">Repositório</a> · <a href="https://github.com/ddiiwoong/sogon-site/releases">Versões</a>
+    </span>
+  </div>
+</footer>
+
+<!-- 복사 버튼 — 근거와 함정은 `site/index.html`의 같은 블록 머리말에 적어 두었다.
+     코드는 한국어판과 글자 단위로 같다. 라벨은 버튼의 `data-*`에서 읽으므로 번역이 끼어들
+     자리가 없다 — 두 판이 갈라지면 한쪽만 고치는 일이 생긴다. -->
+<script>
+(function () {
+  "use strict";
+
+  function copyViaTextarea(text) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.top = "-1000px";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+
+  function selectNode(node) {
+    var sel = window.getSelection ? window.getSelection() : null;
+    if (!sel || !document.createRange) { return; }
+    var range = document.createRange();
+    range.selectNodeContents(node);
+    sel.removeAllRanges();
+    sel.addRange(range);
+  }
+
+  function wire(btn) {
+    var target = document.getElementById(btn.getAttribute("data-copy"));
+    if (!target) { return; }  // 대상이 없으면 버튼을 켜지 않는다
+
+    var idle = btn.textContent;
+    var copied = btn.getAttribute("data-copied") || idle;
+    var failed = btn.getAttribute("data-failed") || idle;
+    var timer = null;
+
+    function finish(ok) {
+      btn.textContent = ok ? copied : failed;
+      if (!ok) { selectNode(target); }
+      if (timer) { clearTimeout(timer); }
+      timer = setTimeout(function () { btn.textContent = idle; }, 2000);
+    }
+
+    btn.addEventListener("click", function () {
+      var text = target.textContent.trim();
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(
+          function () { finish(true); },
+          function () { finish(copyViaTextarea(text)); }
+        );
+      } else {
+        finish(copyViaTextarea(text));
+      }
+    });
+
+    btn.hidden = false;
+  }
+
+  var buttons = document.querySelectorAll("button.copy-btn[data-copy]");
+  for (var i = 0; i < buttons.length; i++) { wire(buttons[i]); }
+})();
+</script>
+
+</body>
+</html>

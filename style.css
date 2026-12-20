@@ -42,12 +42,24 @@ a:hover { text-decoration: underline; }
 .lang {
   display: flex;
   justify-content: flex-end;
-  gap: 10px;
+  flex-wrap: wrap;
+  gap: 4px 10px;
   padding-top: 20px;
   font-size: 14px;
   color: var(--text-dim);
 }
 .lang a[aria-current="page"] { color: var(--text); font-weight: 600; }
+.lang select {
+  font: inherit;
+  color: var(--text);
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color-scheme: dark;
+  padding: 4px 28px 4px 10px;
+  cursor: pointer;
+}
+.lang select:focus-visible { outline: 2px solid var(--accent-2); outline-offset: 2px; }
 
 /* 히어로 */
 header.hero { padding: 48px 0 56px; text-align: center; }
