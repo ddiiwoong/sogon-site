@@ -56,7 +56,7 @@ code, pre { background: rgba(127, 127, 127, 0.18); }
 <h2>설명서</h2>
 <ul><li><a href="https://sogon.dev/">사용 설명서</a>의 각 언어판에서 앱 화면 이름(메뉴·버튼·설정 이름)을 그 언어의 앱 화면 이름으로 맞췄습니다.</li><li>시스템 설정 경로와 권한 이름도 각 언어의 macOS 이름으로 적었습니다(Apple 지원 문서 기준).</li><li>설명서의 스크린샷을 언어마다 그 언어의 앱 화면으로 다시 찍었습니다.</li></ul>
 <h2>아이폰 앱</h2>
-<p>아이폰에서 녹음해 이 Mac으로 보내는 <strong>소곤 녹음기</strong>는 <a href="https://testflight.apple.com/join/TTRpgJvg">TestFlight 베타 참여</a>에서 받습니다.</p>
+<p>아이폰에서 녹음해 이 Mac으로 보내는 <strong>소곤 녹음기</strong>는 <a href="https://apps.apple.com/kr/app/id6843682568">App Store</a>에서 받습니다.</p>
 ]]></description>
       <enclosure url="https://github.com/ddiiwoong/sogon-site/releases/download/v0.38.0/Sogon.dmg"
                  length="27950392"
@@ -109,7 +109,7 @@ code, pre { background: rgba(127, 127, 127, 0.18); }
 <h2>랜딩 페이지와 설명서</h2>
 <ul><li><a href="https://sogon.dev/">sogon.dev</a> 소개 페이지를 10개 언어로 볼 수 있습니다. 위쪽 언어 메뉴에서 고릅니다.</li><li>설명서의 언어 메뉴를 위쪽 막대 맨 오른쪽으로 옮겼습니다.</li></ul>
 <h2>아이폰 앱</h2>
-<p>아이폰에서 녹음해 이 Mac으로 보내는 <strong>소곤 녹음기</strong>는 <a href="https://testflight.apple.com/join/TTRpgJvg">TestFlight 베타 참여</a>에서 받습니다.</p>
+<p>아이폰에서 녹음해 이 Mac으로 보내는 <strong>소곤 녹음기</strong>는 <a href="https://apps.apple.com/kr/app/id6843682568">App Store</a>에서 받습니다.</p>
 ]]></description>
       <enclosure url="https://github.com/ddiiwoong/sogon-site/releases/download/v0.37.0/Sogon.dmg"
                  length="27538724"
@@ -156,7 +156,7 @@ code, pre { background: rgba(127, 127, 127, 0.18); }
 <p>Cohere Transcribe 모델을 처음 받을 때 <code>Cohere 모델 파일을 받지 못했습니다 (HTTP 503): coremldata.bin</code>이 나오며 멈출 수 있었습니다. Hugging Face 서버가 잠시 응답하지 않을 때 파일 하나라도 실패하면 받기 전체를 그만뒀기 때문입니다.</p>
 <ul><li>이제 서버가 잠시 응답하지 않거나 연결이 끊기면 그 파일을 2초, 5초, 15초 뒤에 다시 받습니다. 서버가 기다릴 시간을 알려 주면 그 시간만큼 기다립니다(최대 60초).</li><li>그래도 받지 못하면 어느 파일인지 경로로 알려 줍니다(<code>Decoder8.mlmodelc/analytics/coremldata.bin</code>처럼). 모델 탭에서 <code>다시 시도</code>를 누르면 이미 받은 파일은 그대로 두고 나머지만 받습니다.</li></ul>
 <h2>아이폰 앱</h2>
-<p>아이폰에서 녹음해 이 Mac으로 보내는 <strong>소곤 녹음기</strong>는 <a href="https://testflight.apple.com/join/TTRpgJvg">TestFlight 베타 참여</a>에서 받습니다.</p>
+<p>아이폰에서 녹음해 이 Mac으로 보내는 <strong>소곤 녹음기</strong>는 <a href="https://apps.apple.com/kr/app/id6843682568">App Store</a>에서 받습니다.</p>
 ]]></description>
       <enclosure url="https://github.com/ddiiwoong/sogon-site/releases/download/v0.36.1/Sogon.dmg"
                  length="26059220"
