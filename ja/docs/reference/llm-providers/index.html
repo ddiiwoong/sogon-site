@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">LLM プロバイダとプロンプト | Sogon</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:image" content="https://sogon.dev/ja/og.png"><meta data-rh="true" name="twitter:image" content="https://sogon.dev/ja/og.png"><meta data-rh="true" property="og:url" content="https://sogon.dev/ja/docs/reference/llm-providers/"><meta data-rh="true" property="og:locale" content="ja_JP"><meta data-rh="true" property="og:locale:alternate" content="ko_KR"><meta data-rh="true" property="og:locale:alternate" content="en_US"><meta data-rh="true" property="og:locale:alternate" content="zh_Hans"><meta data-rh="true" property="og:locale:alternate" content="zh_Hant"><meta data-rh="true" property="og:locale:alternate" content="es"><meta data-rh="true" property="og:locale:alternate" content="fr"><meta data-rh="true" property="og:locale:alternate" content="de"><meta data-rh="true" property="og:locale:alternate" content="it"><meta data-rh="true" property="og:locale:alternate" content="pt_BR"><meta data-rh="true" name="docusaurus_locale" content="ja"><meta data-rh="true" name="docsearch:language" content="ja"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="LLM プロバイダとプロンプト | Sogon"><meta data-rh="true" name="description" content="プロバイダの違い、補正モード、プロンプトテンプレート、LLM に送られる内容を示します。"><meta data-rh="true" property="og:description" content="プロバイダの違い、補正モード、プロンプトテンプレート、LLM に送られる内容を示します。"><link data-rh="true" rel="icon" href="/ja/img/icon.png"><link data-rh="true" rel="canonical" href="https://sogon.dev/ja/docs/reference/llm-providers/"><link data-rh="true" rel="alternate" href="https://sogon.dev/docs/reference/llm-providers/" hreflang="ko-KR"><link data-rh="true" rel="alternate" href="https://sogon.dev/en/docs/reference/llm-providers/" hreflang="en-US"><link data-rh="true" rel="alternate" href="https://sogon.dev/ja/docs/reference/llm-providers/" hreflang="ja-JP"><link data-rh="true" rel="alternate" href="https://sogon.dev/zh-hans/docs/reference/llm-providers/" hreflang="zh-Hans"><link data-rh="true" rel="alternate" href="https://sogon.dev/zh-hant/docs/reference/llm-providers/" hreflang="zh-Hant"><link data-rh="true" rel="alternate" href="https://sogon.dev/es/docs/reference/llm-providers/" hreflang="es"><link data-rh="true" rel="alternate" href="https://sogon.dev/fr/docs/reference/llm-providers/" hreflang="fr"><link data-rh="true" rel="alternate" href="https://sogon.dev/de/docs/reference/llm-providers/" hreflang="de"><link data-rh="true" rel="alternate" href="https://sogon.dev/it/docs/reference/llm-providers/" hreflang="it"><link data-rh="true" rel="alternate" href="https://sogon.dev/pt/docs/reference/llm-providers/" hreflang="pt-BR"><link data-rh="true" rel="alternate" href="https://sogon.dev/docs/reference/llm-providers/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LLM プロバイダ","item":"https://sogon.dev/ja/docs/reference/llm-providers"}]}</script><link rel="stylesheet" href="/ja/assets/css/styles.eed56f57.css">
-<script src="/ja/assets/js/runtime~main.1c7b8711.js" defer="defer"></script>
-<script src="/ja/assets/js/main.c886006c.js" defer="defer"></script>
+<script src="/ja/assets/js/runtime~main.87eb7d73.js" defer="defer"></script>
+<script src="/ja/assets/js/main.4fcc293c.js" defer="defer"></script>
 </head>
 <body>
 <svg style="display: none;"><defs>
@@ -24,9 +24,9 @@
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="minutes-llm-とリクエストごとの選択">Minutes LLM とリクエストごとの選択<a href="#minutes-llm-とリクエストごとの選択" class="hash-link" aria-label="Minutes LLM とリクエストごとの選択 への直接リンク" title="Minutes LLM とリクエストごとの選択 への直接リンク" translate="no">​</a></h2>
 <p>音声入力と議事録で別々の LLM を使えます。音声入力は速いモデルが向いており、議事録は待てるので大きいモデルが使えます。</p>
 <ul>
-<li class=""><strong>Correction provider</strong>（Settings → LLM の上部）: 音声入力の補正、選択テキストの書き換え、LLM 翻訳、スニペット名の提案に使います。</li>
-<li class=""><strong>Minutes LLM</strong>（そのすぐ下）: 会議終了時に作る議事録と文字起こしの整文に使います。デフォルトは <code>Same as correction provider</code> です。別の LLM を選ぶと、そのモデルも選びます。</li>
-<li class=""><strong>履歴の LLM リクエスト</strong>（Settings → History → Meetings → <code>Ask LLM</code>）: リクエストごとに LLM とモデルを選びます。初期値は Minutes LLM です。ここでの選択はそのリクエストだけに適用され、設定は変わりません。各結果には使った LLM とモデルが記録されるため、モデル間の比較がしやすくなります。</li>
+<li class=""><strong>Correction provider</strong>（設定 → LLM の上部）: 音声入力の補正、選択テキストの書き換え、LLM 翻訳、スニペット名の提案に使います。</li>
+<li class=""><strong>Minutes LLM</strong>（そのすぐ下）: 会議終了時に作る議事録と文字起こしの整文に使います。デフォルトは <code>補正プロバイダと同じ</code> です。別の LLM を選ぶと、そのモデルも選びます。</li>
+<li class=""><strong>履歴の LLM リクエスト</strong>（設定 → 履歴 → Meetings → <code>LLM に質問</code>）: リクエストごとに LLM とモデルを選びます。初期値は Minutes LLM です。ここでの選択はそのリクエストだけに適用され、設定は変わりません。各結果には使った LLM とモデルが記録されるため、モデル間の比較がしやすくなります。</li>
 </ul>
 <p>Local MLX を Minutes LLM と履歴リクエストに選べるのは、補正プロバイダが Local MLX のときだけです。別の LLM を使っている間に選ぶと、1回のリクエストのために大きなモデルがメモリに読み込まれるためです。</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="kiro-cli">kiro-cli<a href="#kiro-cli" class="hash-link" aria-label="kiro-cli への直接リンク" title="kiro-cli への直接リンク" translate="no">​</a></h2>
@@ -35,10 +35,10 @@
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="設定">設定<a href="#設定" class="hash-link" aria-label="設定 への直接リンク" title="設定 への直接リンク" translate="no">​</a></h3>
 <ul>
 <li class="">kiro-cli を選んだ場所でモデルを選びます。リストは <code>kiro-cli chat --list-models</code> から取得し、モデルごとのクレジット倍率（<code>×0.06</code> など）も表示されます。</li>
-<li class="">実行ファイル、接続テスト、グローバル設定に関する注意は、Settings → LLM の下部にある <code>kiro-cli</code> セクションにあります。</li>
+<li class="">実行ファイル、接続テスト、グローバル設定に関する注意は、設定 → LLM の下部にある <code>kiro-cli</code> セクションにあります。</li>
 <li class="">Sogon は実行ファイルを <code>~/.local/bin/kiro-cli</code>、<code>/opt/homebrew/bin/kiro-cli</code>、<code>/usr/local/bin/kiro-cli</code>、<code>/Applications/Kiro CLI.app</code> の順に探します。パスを入力した場合は、そのパスだけを使います。</li>
 <li class="">サインインは kiro-cli 側で、ターミナルから <code>kiro-cli login</code> を実行します。Sogon はキーを受け取りません。</li>
-<li class="">kiro-cli がインストールされていない場合、<code>kiro-cli</code> セクションにインストールコマンド（<code>curl -fsSL https://cli.kiro.dev/install | bash</code>）と <code>Copy</code>、<code>Open install page</code>、<code>Check again</code> が表示されます。サインインしていないために呼び出しが終わった場合は、<code>kiro-cli login</code> を案内します。</li>
+<li class="">kiro-cli がインストールされていない場合、<code>kiro-cli</code> セクションにインストールコマンド（<code>curl -fsSL https://cli.kiro.dev/install | bash</code>）と <code>コピー</code>、<code>インストールページを開く</code>、<code>再確認</code> が表示されます。サインインしていないために呼び出しが終わった場合は、<code>kiro-cli login</code> を案内します。</li>
 </ul>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="呼び出し方">呼び出し方<a href="#呼び出し方" class="hash-link" aria-label="呼び出し方 への直接リンク" title="呼び出し方 への直接リンク" translate="no">​</a></h3>
 <ul>
@@ -49,20 +49,20 @@
 <li class="">呼び出しが終わると、kiro-cli が保存したセッションは削除されます。呼び出しが失敗した場合やキャンセルした場合も同様です。</li>
 </ul>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="グローバル-steering-も一緒に読み込まれる">グローバル steering も一緒に読み込まれる<a href="#グローバル-steering-も一緒に読み込まれる" class="hash-link" aria-label="グローバル steering も一緒に読み込まれる への直接リンク" title="グローバル steering も一緒に読み込まれる への直接リンク" translate="no">​</a></h3>
-<p>アプリ専用フォルダからでも、kiro-cli は呼び出しのたびに <code>~/.kiro/steering</code> のすべてのファイルを読み込み、これをオフにする方法はありません。これらのルールが補正や議事録の結果に影響することがあります。そのため Sogon は、呼び出しごとに実際に読み込まれたファイルを読み取り、Settings と履歴の <code>Ask LLM</code> パネルに <code>1 global setting file(s) are applied too: ~/.kiro/steering/a.md</code> のように表示します。<code>~/.kiro/skills</code> のスキルは名前と説明だけが一覧に載り、ツールが許可されていないため本文は読まれません。</p>
+<p>アプリ専用フォルダからでも、kiro-cli は呼び出しのたびに <code>~/.kiro/steering</code> のすべてのファイルを読み込み、これをオフにする方法はありません。これらのルールが補正や議事録の結果に影響することがあります。そのため Sogon は、呼び出しごとに実際に読み込まれたファイルを読み取り、Settings と履歴の <code>LLM に質問</code> パネルに <code>1 global setting file(s) are applied too: ~/.kiro/steering/a.md</code> のように表示します。<code>~/.kiro/skills</code> のスキルは名前と説明だけが一覧に載り、ツールが許可されていないため本文は読まれません。</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="補正モード">補正モード<a href="#補正モード" class="hash-link" aria-label="補正モード への直接リンク" title="補正モード への直接リンク" translate="no">​</a></h2>
 <table><thead><tr><th>モード</th><th>動作</th><th>原文の保護</th></tr></thead><tbody><tr><td>Standard (STT Correction)</td><td>誤認識、スペース、英語の用語表記を直します</td><td>単語の50%以上が変わると原文を使います。</td></tr><tr><td>Filler Removal</td><td>フィラーを削ります</td><td>上と同じです。</td></tr><tr><td>Structured</td><td>リストや段落に整理します</td><td>形を変えることが前提のため適用しません。</td></tr><tr><td>Custom</td><td>選んだプロンプトテンプレートを使います</td><td>適用しません。</td></tr></tbody></table>
 <p>補正の後、原文にあった英語の用語が消えていたら元に戻し、Dictionary の補正をもう一度適用します。</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="プロンプトテンプレート">プロンプトテンプレート<a href="#プロンプトテンプレート" class="hash-link" aria-label="プロンプトテンプレート への直接リンク" title="プロンプトテンプレート への直接リンク" translate="no">​</a></h2>
-<p>Settings → LLM でテンプレートを編集します。組み込みテンプレートは7つあります。</p>
+<p>設定 → LLM でテンプレートを編集します。組み込みテンプレートは7つあります。</p>
 <table><thead><tr><th>テンプレート</th><th>用途</th></tr></thead><tbody><tr><td>General correction</td><td>音声入力を整えます。</td></tr><tr><td>LLM prompt</td><td>声で説明した依頼を、LLM に貼り付けて使いやすい構造にします。</td></tr><tr><td>Meeting notes</td><td>議事録出力の最終パスに使います。</td></tr><tr><td>Summary</td><td>資料を1行の要約と要点に凝縮します。</td></tr><tr><td>Action items</td><td>合意されたフォローアップだけを、記載があれば担当者と期限付きで抜き出します。</td></tr><tr><td>Translation</td><td>コードと識別子はそのままに、韓国語を英語へ、英語を韓国語へ翻訳します。</td></tr><tr><td>Email draft</td><td>話した説明を、件名と本文のあるメールにします。</td></tr></tbody></table>
-<p>最後の4つは長い文字起こし向けに作られているため、<code>History → Session → LLM request</code> に向いています。音声入力のテンプレートとしても使えます。</p>
+<p>最後の4つは長い文字起こし向けに作られているため、<code>履歴 → Session → LLM request</code> に向いています。音声入力のテンプレートとしても使えます。</p>
 <ul>
 <li class="">音声入力用と議事録用のデフォルトテンプレートを1つずつ設定できます。</li>
 <li class="">サンプル入力で結果をプレビューできます。</li>
-<li class="">テンプレートの削除には確認が必要です。削除した組み込みテンプレートは <code>Restore built-ins</code> で戻せますが、ユーザテンプレートは復元できません。</li>
+<li class="">テンプレートの削除には確認が必要です。削除した組み込みテンプレートは <code>組み込みを復元</code> で戻せますが、ユーザテンプレートは復元できません。</li>
 <li class="">アプリを更新しても、すでにある組み込みテンプレートの文面は変わりません。新しい文面を得るには、エディタでテンプレートをデフォルトにリセットしてください。</li>
-<li class="">アップデートで<strong>新しく</strong>増えた組み込みテンプレートは、リストの末尾に自動で追加されます。以前に削除した組み込みテンプレートが勝手に戻ることはなく、<code>Restore built-ins</code> でのみ戻ります。</li>
+<li class="">アップデートで<strong>新しく</strong>増えた組み込みテンプレートは、リストの末尾に自動で追加されます。以前に削除した組み込みテンプレートが勝手に戻ることはなく、<code>組み込みを復元</code> でのみ戻ります。</li>
 </ul>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="llm-に送られるもの">LLM に送られるもの<a href="#llm-に送られるもの" class="hash-link" aria-label="LLM に送られるもの への直接リンク" title="LLM に送られるもの への直接リンク" translate="no">​</a></h2>
 <p>補正は次の2つを送ります。</p>

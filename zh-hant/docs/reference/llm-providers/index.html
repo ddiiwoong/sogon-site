@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">LLM 供應商與提示詞 | Sogon</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:image" content="https://sogon.dev/zh-hant/og.png"><meta data-rh="true" name="twitter:image" content="https://sogon.dev/zh-hant/og.png"><meta data-rh="true" property="og:url" content="https://sogon.dev/zh-hant/docs/reference/llm-providers/"><meta data-rh="true" property="og:locale" content="zh_Hant"><meta data-rh="true" property="og:locale:alternate" content="ko_KR"><meta data-rh="true" property="og:locale:alternate" content="en_US"><meta data-rh="true" property="og:locale:alternate" content="ja_JP"><meta data-rh="true" property="og:locale:alternate" content="zh_Hans"><meta data-rh="true" property="og:locale:alternate" content="es"><meta data-rh="true" property="og:locale:alternate" content="fr"><meta data-rh="true" property="og:locale:alternate" content="de"><meta data-rh="true" property="og:locale:alternate" content="it"><meta data-rh="true" property="og:locale:alternate" content="pt_BR"><meta data-rh="true" name="docusaurus_locale" content="zh-Hant"><meta data-rh="true" name="docsearch:language" content="zh-Hant"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="LLM 供應商與提示詞 | Sogon"><meta data-rh="true" name="description" content="供應商差異、校正模式、提示詞範本，以及傳給 LLM 的內容。"><meta data-rh="true" property="og:description" content="供應商差異、校正模式、提示詞範本，以及傳給 LLM 的內容。"><link data-rh="true" rel="icon" href="/zh-hant/img/icon.png"><link data-rh="true" rel="canonical" href="https://sogon.dev/zh-hant/docs/reference/llm-providers/"><link data-rh="true" rel="alternate" href="https://sogon.dev/docs/reference/llm-providers/" hreflang="ko-KR"><link data-rh="true" rel="alternate" href="https://sogon.dev/en/docs/reference/llm-providers/" hreflang="en-US"><link data-rh="true" rel="alternate" href="https://sogon.dev/ja/docs/reference/llm-providers/" hreflang="ja-JP"><link data-rh="true" rel="alternate" href="https://sogon.dev/zh-hans/docs/reference/llm-providers/" hreflang="zh-Hans"><link data-rh="true" rel="alternate" href="https://sogon.dev/zh-hant/docs/reference/llm-providers/" hreflang="zh-Hant"><link data-rh="true" rel="alternate" href="https://sogon.dev/es/docs/reference/llm-providers/" hreflang="es"><link data-rh="true" rel="alternate" href="https://sogon.dev/fr/docs/reference/llm-providers/" hreflang="fr"><link data-rh="true" rel="alternate" href="https://sogon.dev/de/docs/reference/llm-providers/" hreflang="de"><link data-rh="true" rel="alternate" href="https://sogon.dev/it/docs/reference/llm-providers/" hreflang="it"><link data-rh="true" rel="alternate" href="https://sogon.dev/pt/docs/reference/llm-providers/" hreflang="pt-BR"><link data-rh="true" rel="alternate" href="https://sogon.dev/docs/reference/llm-providers/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LLM 供應商","item":"https://sogon.dev/zh-hant/docs/reference/llm-providers"}]}</script><link rel="stylesheet" href="/zh-hant/assets/css/styles.eed56f57.css">
-<script src="/zh-hant/assets/js/runtime~main.1d7d9998.js" defer="defer"></script>
-<script src="/zh-hant/assets/js/main.bc441b3f.js" defer="defer"></script>
+<script src="/zh-hant/assets/js/runtime~main.f3defa30.js" defer="defer"></script>
+<script src="/zh-hant/assets/js/main.ea321b0d.js" defer="defer"></script>
 </head>
 <body>
 <svg style="display: none;"><defs>
@@ -24,9 +24,9 @@
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="會議記錄-llm-與逐次要求選擇">會議記錄 LLM 與逐次要求選擇<a href="#會議記錄-llm-與逐次要求選擇" class="hash-link" aria-label="會議記錄 LLM 與逐次要求選擇的直接連結" title="會議記錄 LLM 與逐次要求選擇的直接連結" translate="no">​</a></h2>
 <p>聽寫與會議記錄可以使用不同的 LLM。聽寫要快；會議記錄可以等，所以較大的模型也適合。</p>
 <ul>
-<li class=""><strong>Correction provider</strong>（Settings → LLM 頂端）：聽寫校正、改寫選取文字、LLM 翻譯與片語標題建議。</li>
-<li class=""><strong>Minutes LLM</strong>（就在它下方）：會議結束時產生的會議記錄與逐字稿清理。預設是 <code>Same as correction provider</code>。選另一個 LLM 時也要選它的模型。</li>
-<li class=""><strong>History LLM requests</strong>（Settings → History → Meetings → <code>Ask LLM</code>）：每次要求選擇 LLM 與模型。從 Minutes LLM 開始。這裡的選擇只套用於該次要求，不會變更設定。每個結果都會記錄使用的 LLM 與模型，方便跨模型比較結果。</li>
+<li class=""><strong>Correction provider</strong>（設定 → LLM 頂端）：聽寫校正、改寫選取文字、LLM 翻譯與片語標題建議。</li>
+<li class=""><strong>Minutes LLM</strong>（就在它下方）：會議結束時產生的會議記錄與逐字稿清理。預設是 <code>與校正供應商相同</code>。選另一個 LLM 時也要選它的模型。</li>
+<li class=""><strong>History LLM requests</strong>（設定 → 歷史記錄 → Meetings → <code>詢問 LLM</code>）：每次要求選擇 LLM 與模型。從 Minutes LLM 開始。這裡的選擇只套用於該次要求，不會變更設定。每個結果都會記錄使用的 LLM 與模型，方便跨模型比較結果。</li>
 </ul>
 <p>Local MLX 只有在它是校正供應商時，才能選為 Minutes LLM 與歷史記錄要求。在使用其他 LLM 時選它，會為單次要求把大型模型載入記憶體。</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="kiro-cli">kiro-cli<a href="#kiro-cli" class="hash-link" aria-label="kiro-cli的直接連結" title="kiro-cli的直接連結" translate="no">​</a></h2>
@@ -35,10 +35,10 @@
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="設定">設定<a href="#設定" class="hash-link" aria-label="設定的直接連結" title="設定的直接連結" translate="no">​</a></h3>
 <ul>
 <li class="">在你選 kiro-cli 的地方選模型。清單來自 <code>kiro-cli chat --list-models</code>，含每個模型的點數倍率（例如 <code>×0.06</code>）。</li>
-<li class="">執行檔、連線測試與全域設定通知在 Settings → LLM 底部的 <code>kiro-cli</code> 區段。</li>
+<li class="">執行檔、連線測試與全域設定通知在 設定 → LLM 底部的 <code>kiro-cli</code> 區段。</li>
 <li class="">Sogon 依序在 <code>~/.local/bin/kiro-cli</code>、<code>/opt/homebrew/bin/kiro-cli</code>、<code>/usr/local/bin/kiro-cli</code>、<code>/Applications/Kiro CLI.app</code> 尋找執行檔。若你輸入路徑，就只用該路徑。</li>
 <li class="">在 kiro-cli 端用 Terminal 執行 <code>kiro-cli login</code> 登入。Sogon 不收金鑰。</li>
-<li class="">若未安裝 kiro-cli，<code>kiro-cli</code> 區段會顯示安裝指令（<code>curl -fsSL https://cli.kiro.dev/install | bash</code>）以及 <code>Copy</code>、<code>Open install page</code>、<code>Check again</code>。若呼叫因未登入而結束，它會引導你執行 <code>kiro-cli login</code>。</li>
+<li class="">若未安裝 kiro-cli，<code>kiro-cli</code> 區段會顯示安裝指令（<code>curl -fsSL https://cli.kiro.dev/install | bash</code>）以及 <code>拷貝</code>、<code>打開安裝頁面</code>、<code>再檢查一次</code>。若呼叫因未登入而結束，它會引導你執行 <code>kiro-cli login</code>。</li>
 </ul>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="呼叫方式">呼叫方式<a href="#呼叫方式" class="hash-link" aria-label="呼叫方式的直接連結" title="呼叫方式的直接連結" translate="no">​</a></h3>
 <ul>
@@ -49,20 +49,20 @@
 <li class="">呼叫結束時，會刪除 kiro-cli 儲存的工作階段——失敗或取消時也會刪除。</li>
 </ul>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="你的全域-steering-會一起載入">你的全域 steering 會一起載入<a href="#你的全域-steering-會一起載入" class="hash-link" aria-label="你的全域 steering 會一起載入的直接連結" title="你的全域 steering 會一起載入的直接連結" translate="no">​</a></h3>
-<p>即使從 App 專屬資料夾執行，kiro-cli 每次呼叫都會載入 <code>~/.kiro/steering</code> 中的每個檔案，而且無法關閉。這些規則可能影響校正或會議記錄結果。因此 Sogon 每次呼叫都會讀取實際載入了哪些檔案，並顯示在 Settings 與歷史記錄的 <code>Ask LLM</code> 面板，例如 <code>1 global setting file(s) are applied too: ~/.kiro/steering/a.md</code>。<code>~/.kiro/skills</code> 中的技能只列出名稱與描述；因為不允許工具，所以不會讀取其內容。</p>
+<p>即使從 App 專屬資料夾執行，kiro-cli 每次呼叫都會載入 <code>~/.kiro/steering</code> 中的每個檔案，而且無法關閉。這些規則可能影響校正或會議記錄結果。因此 Sogon 每次呼叫都會讀取實際載入了哪些檔案，並顯示在 Settings 與歷史記錄的 <code>詢問 LLM</code> 面板，例如 <code>1 global setting file(s) are applied too: ~/.kiro/steering/a.md</code>。<code>~/.kiro/skills</code> 中的技能只列出名稱與描述；因為不允許工具，所以不會讀取其內容。</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="校正模式">校正模式<a href="#校正模式" class="hash-link" aria-label="校正模式的直接連結" title="校正模式的直接連結" translate="no">​</a></h2>
 <table><thead><tr><th>模式</th><th>作用</th><th>原文保護</th></tr></thead><tbody><tr><td>Standard (STT Correction)</td><td>修正誤辨識、空格與英文術語拼字</td><td>超過 50% 的字詞改變時，使用原文。</td></tr><tr><td>Filler Removal</td><td>移除贅字</td><td>同上。</td></tr><tr><td>Structured</td><td>整理成清單與段落</td><td>不套用，因為預期會改變形式。</td></tr><tr><td>Custom</td><td>使用你選擇的提示詞範本</td><td>不套用。</td></tr></tbody></table>
 <p>校正後，原文中存在但消失的英文術語會還原，字典校正會再套用一次。</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="提示詞範本">提示詞範本<a href="#提示詞範本" class="hash-link" aria-label="提示詞範本的直接連結" title="提示詞範本的直接連結" translate="no">​</a></h2>
-<p>在 Settings → LLM 編輯範本。有七個內建範本：</p>
+<p>在 設定 → LLM 編輯範本。有七個內建範本：</p>
 <table><thead><tr><th>範本</th><th>用途</th></tr></thead><tbody><tr><td>一般校正</td><td>潤飾聽寫。</td></tr><tr><td>LLM 提示詞</td><td>把你口述的要求整理成適合貼到 LLM 的結構。</td></tr><tr><td>會議記錄</td><td>用於會議記錄輸出的最後一輪。</td></tr><tr><td>摘要</td><td>把材料濃縮成一行摘要與重點。</td></tr><tr><td>待辦事項</td><td>只抽出已同意的後續事項，有提到時附上負責人與期限。</td></tr><tr><td>翻譯</td><td>韓文翻英文、英文翻韓文，程式碼與識別字保持原樣。</td></tr><tr><td>電子郵件草稿</td><td>把口述說明變成有主旨與內文的電子郵件。</td></tr></tbody></table>
-<p>最後四個是為長篇轉錄設計的，適合 <code>History → Session → LLM request</code>。它們也能當聽寫範本。</p>
+<p>最後四個是為長篇轉錄設計的，適合 <code>歷史記錄 → Session → LLM request</code>。它們也能當聽寫範本。</p>
 <ul>
 <li class="">為聽寫與會議記錄各設一個預設範本。</li>
 <li class="">用範例輸入預覽結果。</li>
-<li class="">刪除範本會要求確認。刪除的內建範本可用 <code>Restore built-ins</code> 恢復；使用者範本無法復原。</li>
+<li class="">刪除範本會要求確認。刪除的內建範本可用 <code>還原內建範本</code> 恢復；使用者範本無法復原。</li>
 <li class="">更新 App 不會變更你已有的內建範本文字。要取得新文字，請在編輯器中把範本重設為預設值。</li>
-<li class="">更新中<strong>新增</strong>的內建範本會自動加到清單末端。先前刪除的內建範本不會回來——只能透過 <code>Restore built-ins</code> 恢復。</li>
+<li class="">更新中<strong>新增</strong>的內建範本會自動加到清單末端。先前刪除的內建範本不會回來——只能透過 <code>還原內建範本</code> 恢復。</li>
 </ul>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="傳給-llm-的內容">傳給 LLM 的內容<a href="#傳給-llm-的內容" class="hash-link" aria-label="傳給 LLM 的內容的直接連結" title="傳給 LLM 的內容的直接連結" translate="no">​</a></h2>
 <p>校正會送出兩樣東西：</p>

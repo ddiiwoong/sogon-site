@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">LLM 服务商与提示词 | Sogon</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:image" content="https://sogon.dev/zh-hans/og.png"><meta data-rh="true" name="twitter:image" content="https://sogon.dev/zh-hans/og.png"><meta data-rh="true" property="og:url" content="https://sogon.dev/zh-hans/docs/reference/llm-providers/"><meta data-rh="true" property="og:locale" content="zh_Hans"><meta data-rh="true" property="og:locale:alternate" content="ko_KR"><meta data-rh="true" property="og:locale:alternate" content="en_US"><meta data-rh="true" property="og:locale:alternate" content="ja_JP"><meta data-rh="true" property="og:locale:alternate" content="zh_Hant"><meta data-rh="true" property="og:locale:alternate" content="es"><meta data-rh="true" property="og:locale:alternate" content="fr"><meta data-rh="true" property="og:locale:alternate" content="de"><meta data-rh="true" property="og:locale:alternate" content="it"><meta data-rh="true" property="og:locale:alternate" content="pt_BR"><meta data-rh="true" name="docusaurus_locale" content="zh-Hans"><meta data-rh="true" name="docsearch:language" content="zh-Hans"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="LLM 服务商与提示词 | Sogon"><meta data-rh="true" name="description" content="服务商差异、校正模式、提示模板，以及发送给 LLM 的内容。"><meta data-rh="true" property="og:description" content="服务商差异、校正模式、提示模板，以及发送给 LLM 的内容。"><link data-rh="true" rel="icon" href="/zh-hans/img/icon.png"><link data-rh="true" rel="canonical" href="https://sogon.dev/zh-hans/docs/reference/llm-providers/"><link data-rh="true" rel="alternate" href="https://sogon.dev/docs/reference/llm-providers/" hreflang="ko-KR"><link data-rh="true" rel="alternate" href="https://sogon.dev/en/docs/reference/llm-providers/" hreflang="en-US"><link data-rh="true" rel="alternate" href="https://sogon.dev/ja/docs/reference/llm-providers/" hreflang="ja-JP"><link data-rh="true" rel="alternate" href="https://sogon.dev/zh-hans/docs/reference/llm-providers/" hreflang="zh-Hans"><link data-rh="true" rel="alternate" href="https://sogon.dev/zh-hant/docs/reference/llm-providers/" hreflang="zh-Hant"><link data-rh="true" rel="alternate" href="https://sogon.dev/es/docs/reference/llm-providers/" hreflang="es"><link data-rh="true" rel="alternate" href="https://sogon.dev/fr/docs/reference/llm-providers/" hreflang="fr"><link data-rh="true" rel="alternate" href="https://sogon.dev/de/docs/reference/llm-providers/" hreflang="de"><link data-rh="true" rel="alternate" href="https://sogon.dev/it/docs/reference/llm-providers/" hreflang="it"><link data-rh="true" rel="alternate" href="https://sogon.dev/pt/docs/reference/llm-providers/" hreflang="pt-BR"><link data-rh="true" rel="alternate" href="https://sogon.dev/docs/reference/llm-providers/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LLM 服务商","item":"https://sogon.dev/zh-hans/docs/reference/llm-providers"}]}</script><link rel="stylesheet" href="/zh-hans/assets/css/styles.eed56f57.css">
-<script src="/zh-hans/assets/js/runtime~main.7613a9bf.js" defer="defer"></script>
-<script src="/zh-hans/assets/js/main.712bcfbf.js" defer="defer"></script>
+<script src="/zh-hans/assets/js/runtime~main.a33465d8.js" defer="defer"></script>
+<script src="/zh-hans/assets/js/main.4c7cc9b0.js" defer="defer"></script>
 </head>
 <body>
 <svg style="display: none;"><defs>
@@ -25,8 +25,8 @@
 <p>听写和会议纪要可以使用不同的 LLM。听写需要快模型；会议纪要可以等，所以更大的模型更合适。</p>
 <ul>
 <li class=""><strong>Correction provider</strong>（设置 → LLM 顶部）：听写校正、改写所选文字、LLM 翻译和文本片段名称建议。</li>
-<li class=""><strong>Minutes LLM</strong>（紧随其后）：会议结束时生成的会议纪要和转写稿整理。默认是 <code>Same as correction provider</code>。选择其他 LLM 时也要选它的模型。</li>
-<li class=""><strong>History LLM requests</strong>（设置 → History → Meetings → <code>Ask LLM</code>）：为每次请求选择 LLM 和模型。从 Minutes LLM 开始。这里的选择只适用于该请求，不会更改你的设置。每个结果都会记录使用的 LLM 和模型，方便跨模型比较结果。</li>
+<li class=""><strong>Minutes LLM</strong>（紧随其后）：会议结束时生成的会议纪要和转写稿整理。默认是 <code>与校正服务商相同</code>。选择其他 LLM 时也要选它的模型。</li>
+<li class=""><strong>History LLM requests</strong>（设置 → 历史记录 → Meetings → <code>询问 LLM</code>）：为每次请求选择 LLM 和模型。从 Minutes LLM 开始。这里的选择只适用于该请求，不会更改你的设置。每个结果都会记录使用的 LLM 和模型，方便跨模型比较结果。</li>
 </ul>
 <p>只有 Local MLX 是校正服务商时，才能把它选为 Minutes LLM 和历史请求的 LLM。在另一个 LLM 使用期间选择它，会为单次请求把一个大模型载入内存。</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="kiro-cli">kiro-cli<a href="#kiro-cli" class="hash-link" aria-label="kiro-cli的直接链接" title="kiro-cli的直接链接" translate="no">​</a></h2>
@@ -38,7 +38,7 @@
 <li class="">可执行文件、连接测试和关于全局设置的通知在设置 → LLM 底部的 <code>kiro-cli</code> 部分。</li>
 <li class="">Sogon 会按顺序在 <code>~/.local/bin/kiro-cli</code>、<code>/opt/homebrew/bin/kiro-cli</code>、<code>/usr/local/bin/kiro-cli</code> 和 <code>/Applications/Kiro CLI.app</code> 查找可执行文件。如果你输入路径，就只使用该路径。</li>
 <li class="">在 kiro-cli 一侧登录：在终端运行 <code>kiro-cli login</code>。Sogon 不接收密钥。</li>
-<li class="">如果未安装 kiro-cli，<code>kiro-cli</code> 部分会显示安装命令（<code>curl -fsSL https://cli.kiro.dev/install | bash</code>）以及 <code>Copy</code>、<code>Open install page</code> 和 <code>Check again</code>。如果调用因未登录而结束，它会引导你执行 <code>kiro-cli login</code>。</li>
+<li class="">如果未安装 kiro-cli，<code>kiro-cli</code> 部分会显示安装命令（<code>curl -fsSL https://cli.kiro.dev/install | bash</code>）以及 <code>复制</code>、<code>打开安装页面</code> 和 <code>重新检查</code>。如果调用因未登录而结束，它会引导你执行 <code>kiro-cli login</code>。</li>
 </ul>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="调用方式">调用方式<a href="#调用方式" class="hash-link" aria-label="调用方式的直接链接" title="调用方式的直接链接" translate="no">​</a></h3>
 <ul>
@@ -49,20 +49,20 @@
 <li class="">调用结束后，kiro-cli 保存的会话会被删除——调用失败或你取消时也会删除。</li>
 </ul>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="你的全局-steering-会一并加载">你的全局 steering 会一并加载<a href="#你的全局-steering-会一并加载" class="hash-link" aria-label="你的全局 steering 会一并加载的直接链接" title="你的全局 steering 会一并加载的直接链接" translate="no">​</a></h3>
-<p>即使从应用专属文件夹运行，kiro-cli 每次调用都会加载 <code>~/.kiro/steering</code> 中的所有文件，而且无法关闭。这些规则可能影响校正或会议纪要结果。因此 Sogon 会读取每次调用实际加载的文件，并显示在设置和历史的 <code>Ask LLM</code> 面板中，例如 <code>1 global setting file(s) are applied too: ~/.kiro/steering/a.md</code>。<code>~/.kiro/skills</code> 中的技能只按名称和描述列出；由于不允许工具，正文不会被读取。</p>
+<p>即使从应用专属文件夹运行，kiro-cli 每次调用都会加载 <code>~/.kiro/steering</code> 中的所有文件，而且无法关闭。这些规则可能影响校正或会议纪要结果。因此 Sogon 会读取每次调用实际加载的文件，并显示在设置和历史的 <code>询问 LLM</code> 面板中，例如 <code>1 global setting file(s) are applied too: ~/.kiro/steering/a.md</code>。<code>~/.kiro/skills</code> 中的技能只按名称和描述列出；由于不允许工具，正文不会被读取。</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="校正模式">校正模式<a href="#校正模式" class="hash-link" aria-label="校正模式的直接链接" title="校正模式的直接链接" translate="no">​</a></h2>
 <table><thead><tr><th>模式</th><th>作用</th><th>原文保护</th></tr></thead><tbody><tr><td>Standard (STT Correction)</td><td>修正误识别、空格和英文术语拼写</td><td>超过 50% 的词语变化时使用原文。</td></tr><tr><td>Filler Removal</td><td>去除语气词</td><td>同上。</td></tr><tr><td>Structured</td><td>整理成列表和段落</td><td>不适用，因为预期会改变形态。</td></tr><tr><td>Custom</td><td>使用你选择的提示模板</td><td>不适用。</td></tr></tbody></table>
 <p>校正之后，原文中存在但消失的英文术语会被恢复，词典校正映射会再应用一次。</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="提示模板">提示模板<a href="#提示模板" class="hash-link" aria-label="提示模板的直接链接" title="提示模板的直接链接" translate="no">​</a></h2>
 <p>在设置 → LLM 中编辑模板。有七个内置模板：</p>
 <table><thead><tr><th>模板</th><th>用途</th></tr></thead><tbody><tr><td>General correction</td><td>润色听写。</td></tr><tr><td>LLM prompt</td><td>把你口述的请求整理成适合粘贴到 LLM 的结构。</td></tr><tr><td>Meeting notes</td><td>用于会议纪要输出的最后一遍处理。</td></tr><tr><td>Summary</td><td>把材料压缩成一行摘要和要点。</td></tr><tr><td>Action items</td><td>只提取已约定的后续事项，有明确说明时带上负责人和截止日期。</td></tr><tr><td>Translation</td><td>韩语译成英语、英语译成韩语，代码和标识符保持不动。</td></tr><tr><td>Email draft</td><td>把口述说明整理成带主题行和正文的电子邮件。</td></tr></tbody></table>
-<p>后四个是为长转写稿设计的，所以适合 <code>History → Session → LLM request</code>。它们也可以作为听写模板使用。</p>
+<p>后四个是为长转写稿设计的，所以适合 <code>历史记录 → Session → LLM request</code>。它们也可以作为听写模板使用。</p>
 <ul>
 <li class="">为听写和会议纪要各设一个默认模板。</li>
 <li class="">用示例输入预览结果。</li>
-<li class="">删除模板会要求确认。删除的内置模板可以用 <code>Restore built-ins</code> 恢复；用户模板无法恢复。</li>
+<li class="">删除模板会要求确认。删除的内置模板可以用 <code>恢复内置项</code> 恢复；用户模板无法恢复。</li>
 <li class="">更新应用不会更改你已有的内置模板文字。要获取新文字，请在编辑器中把模板重置为默认值。</li>
-<li class="">更新中<strong>新增</strong>的内置模板会自动添加到列表末尾。你之前删除的内置模板不会回来——只有通过 <code>Restore built-ins</code> 才会恢复。</li>
+<li class="">更新中<strong>新增</strong>的内置模板会自动添加到列表末尾。你之前删除的内置模板不会回来——只有通过 <code>恢复内置项</code> 才会恢复。</li>
 </ul>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="发送给-llm-的内容">发送给 LLM 的内容<a href="#发送给-llm-的内容" class="hash-link" aria-label="发送给 LLM 的内容的直接链接" title="发送给 LLM 的内容的直接链接" translate="no">​</a></h2>
 <p>校正发送两样东西：</p>

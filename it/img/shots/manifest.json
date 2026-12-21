@@ -1,7 +1,7 @@
 {
-  "en": {
+  "de": {
     "control-popover": {
-      "height": 576,
+      "height": 580,
       "width": 340
     },
     "onboarding-features": {
@@ -25,11 +25,11 @@
       "width": 700
     },
     "settings-history": {
-      "height": 659,
+      "height": 660,
       "width": 700
     },
     "settings-history-meeting": {
-      "height": 753,
+      "height": 832,
       "width": 700
     },
     "settings-llm": {
@@ -37,11 +37,341 @@
       "width": 700
     },
     "settings-snippets": {
-      "height": 759,
+      "height": 770,
       "width": 700
     },
     "settings-status": {
-      "height": 643,
+      "height": 648,
+      "width": 700
+    },
+    "settings-stt": {
+      "height": 832,
+      "width": 700
+    },
+    "snippet-palette": {
+      "height": 552,
+      "width": 480
+    },
+    "text-input": {
+      "height": 263,
+      "width": 520
+    },
+    "translate-result": {
+      "height": 560,
+      "width": 900
+    },
+    "voice-bar": {
+      "height": 120,
+      "width": 476
+    }
+  },
+  "en": {
+    "control-popover": {
+      "height": 580,
+      "width": 340
+    },
+    "onboarding-features": {
+      "height": 692,
+      "width": 560
+    },
+    "onboarding-permissions": {
+      "height": 692,
+      "width": 560
+    },
+    "selection-actions": {
+      "height": 327,
+      "width": 310
+    },
+    "settings-dictionary": {
+      "height": 425,
+      "width": 700
+    },
+    "settings-general": {
+      "height": 832,
+      "width": 700
+    },
+    "settings-history": {
+      "height": 660,
+      "width": 700
+    },
+    "settings-history-meeting": {
+      "height": 832,
+      "width": 700
+    },
+    "settings-llm": {
+      "height": 832,
+      "width": 700
+    },
+    "settings-snippets": {
+      "height": 760,
+      "width": 700
+    },
+    "settings-status": {
+      "height": 648,
+      "width": 700
+    },
+    "settings-stt": {
+      "height": 832,
+      "width": 700
+    },
+    "snippet-palette": {
+      "height": 552,
+      "width": 480
+    },
+    "text-input": {
+      "height": 263,
+      "width": 520
+    },
+    "translate-result": {
+      "height": 560,
+      "width": 900
+    },
+    "voice-bar": {
+      "height": 120,
+      "width": 476
+    }
+  },
+  "es": {
+    "control-popover": {
+      "height": 580,
+      "width": 340
+    },
+    "onboarding-features": {
+      "height": 692,
+      "width": 560
+    },
+    "onboarding-permissions": {
+      "height": 692,
+      "width": 560
+    },
+    "selection-actions": {
+      "height": 327,
+      "width": 310
+    },
+    "settings-dictionary": {
+      "height": 425,
+      "width": 700
+    },
+    "settings-general": {
+      "height": 832,
+      "width": 700
+    },
+    "settings-history": {
+      "height": 660,
+      "width": 700
+    },
+    "settings-history-meeting": {
+      "height": 832,
+      "width": 700
+    },
+    "settings-llm": {
+      "height": 832,
+      "width": 700
+    },
+    "settings-snippets": {
+      "height": 760,
+      "width": 700
+    },
+    "settings-status": {
+      "height": 648,
+      "width": 700
+    },
+    "settings-stt": {
+      "height": 832,
+      "width": 700
+    },
+    "snippet-palette": {
+      "height": 552,
+      "width": 480
+    },
+    "text-input": {
+      "height": 263,
+      "width": 520
+    },
+    "translate-result": {
+      "height": 560,
+      "width": 900
+    },
+    "voice-bar": {
+      "height": 120,
+      "width": 476
+    }
+  },
+  "fr": {
+    "control-popover": {
+      "height": 580,
+      "width": 340
+    },
+    "onboarding-features": {
+      "height": 692,
+      "width": 560
+    },
+    "onboarding-permissions": {
+      "height": 692,
+      "width": 560
+    },
+    "selection-actions": {
+      "height": 327,
+      "width": 310
+    },
+    "settings-dictionary": {
+      "height": 425,
+      "width": 700
+    },
+    "settings-general": {
+      "height": 832,
+      "width": 700
+    },
+    "settings-history": {
+      "height": 660,
+      "width": 700
+    },
+    "settings-history-meeting": {
+      "height": 832,
+      "width": 700
+    },
+    "settings-llm": {
+      "height": 832,
+      "width": 700
+    },
+    "settings-snippets": {
+      "height": 783,
+      "width": 700
+    },
+    "settings-status": {
+      "height": 648,
+      "width": 700
+    },
+    "settings-stt": {
+      "height": 832,
+      "width": 700
+    },
+    "snippet-palette": {
+      "height": 552,
+      "width": 480
+    },
+    "text-input": {
+      "height": 263,
+      "width": 520
+    },
+    "translate-result": {
+      "height": 560,
+      "width": 900
+    },
+    "voice-bar": {
+      "height": 120,
+      "width": 476
+    }
+  },
+  "it": {
+    "control-popover": {
+      "height": 580,
+      "width": 340
+    },
+    "onboarding-features": {
+      "height": 692,
+      "width": 560
+    },
+    "onboarding-permissions": {
+      "height": 692,
+      "width": 560
+    },
+    "selection-actions": {
+      "height": 327,
+      "width": 310
+    },
+    "settings-dictionary": {
+      "height": 437,
+      "width": 700
+    },
+    "settings-general": {
+      "height": 832,
+      "width": 700
+    },
+    "settings-history": {
+      "height": 660,
+      "width": 700
+    },
+    "settings-history-meeting": {
+      "height": 832,
+      "width": 700
+    },
+    "settings-llm": {
+      "height": 832,
+      "width": 700
+    },
+    "settings-snippets": {
+      "height": 760,
+      "width": 700
+    },
+    "settings-status": {
+      "height": 648,
+      "width": 700
+    },
+    "settings-stt": {
+      "height": 832,
+      "width": 700
+    },
+    "snippet-palette": {
+      "height": 552,
+      "width": 480
+    },
+    "text-input": {
+      "height": 263,
+      "width": 520
+    },
+    "translate-result": {
+      "height": 560,
+      "width": 900
+    },
+    "voice-bar": {
+      "height": 120,
+      "width": 476
+    }
+  },
+  "ja": {
+    "control-popover": {
+      "height": 580,
+      "width": 340
+    },
+    "onboarding-features": {
+      "height": 692,
+      "width": 560
+    },
+    "onboarding-permissions": {
+      "height": 692,
+      "width": 560
+    },
+    "selection-actions": {
+      "height": 327,
+      "width": 310
+    },
+    "settings-dictionary": {
+      "height": 438,
+      "width": 700
+    },
+    "settings-general": {
+      "height": 832,
+      "width": 700
+    },
+    "settings-history": {
+      "height": 660,
+      "width": 700
+    },
+    "settings-history-meeting": {
+      "height": 832,
+      "width": 700
+    },
+    "settings-llm": {
+      "height": 832,
+      "width": 700
+    },
+    "settings-snippets": {
+      "height": 747,
+      "width": 700
+    },
+    "settings-status": {
+      "height": 648,
       "width": 700
     },
     "settings-stt": {
@@ -67,7 +397,7 @@
   },
   "ko": {
     "control-popover": {
-      "height": 576,
+      "height": 580,
       "width": 340
     },
     "onboarding-features": {
@@ -91,11 +421,11 @@
       "width": 700
     },
     "settings-history": {
-      "height": 649,
+      "height": 650,
       "width": 700
     },
     "settings-history-meeting": {
-      "height": 743,
+      "height": 805,
       "width": 700
     },
     "settings-llm": {
@@ -103,11 +433,209 @@
       "width": 700
     },
     "settings-snippets": {
-      "height": 746,
+      "height": 747,
       "width": 700
     },
     "settings-status": {
-      "height": 643,
+      "height": 648,
+      "width": 700
+    },
+    "settings-stt": {
+      "height": 832,
+      "width": 700
+    },
+    "snippet-palette": {
+      "height": 552,
+      "width": 480
+    },
+    "text-input": {
+      "height": 263,
+      "width": 520
+    },
+    "translate-result": {
+      "height": 560,
+      "width": 900
+    },
+    "voice-bar": {
+      "height": 120,
+      "width": 476
+    }
+  },
+  "pt-BR": {
+    "control-popover": {
+      "height": 580,
+      "width": 340
+    },
+    "onboarding-features": {
+      "height": 692,
+      "width": 560
+    },
+    "onboarding-permissions": {
+      "height": 692,
+      "width": 560
+    },
+    "selection-actions": {
+      "height": 327,
+      "width": 310
+    },
+    "settings-dictionary": {
+      "height": 437,
+      "width": 700
+    },
+    "settings-general": {
+      "height": 832,
+      "width": 700
+    },
+    "settings-history": {
+      "height": 660,
+      "width": 700
+    },
+    "settings-history-meeting": {
+      "height": 832,
+      "width": 700
+    },
+    "settings-llm": {
+      "height": 832,
+      "width": 700
+    },
+    "settings-snippets": {
+      "height": 760,
+      "width": 700
+    },
+    "settings-status": {
+      "height": 648,
+      "width": 700
+    },
+    "settings-stt": {
+      "height": 832,
+      "width": 700
+    },
+    "snippet-palette": {
+      "height": 552,
+      "width": 480
+    },
+    "text-input": {
+      "height": 263,
+      "width": 520
+    },
+    "translate-result": {
+      "height": 560,
+      "width": 900
+    },
+    "voice-bar": {
+      "height": 120,
+      "width": 476
+    }
+  },
+  "zh-Hans": {
+    "control-popover": {
+      "height": 580,
+      "width": 340
+    },
+    "onboarding-features": {
+      "height": 692,
+      "width": 560
+    },
+    "onboarding-permissions": {
+      "height": 692,
+      "width": 560
+    },
+    "selection-actions": {
+      "height": 327,
+      "width": 310
+    },
+    "settings-dictionary": {
+      "height": 425,
+      "width": 700
+    },
+    "settings-general": {
+      "height": 832,
+      "width": 700
+    },
+    "settings-history": {
+      "height": 650,
+      "width": 700
+    },
+    "settings-history-meeting": {
+      "height": 805,
+      "width": 700
+    },
+    "settings-llm": {
+      "height": 832,
+      "width": 700
+    },
+    "settings-snippets": {
+      "height": 747,
+      "width": 700
+    },
+    "settings-status": {
+      "height": 648,
+      "width": 700
+    },
+    "settings-stt": {
+      "height": 832,
+      "width": 700
+    },
+    "snippet-palette": {
+      "height": 552,
+      "width": 480
+    },
+    "text-input": {
+      "height": 263,
+      "width": 520
+    },
+    "translate-result": {
+      "height": 560,
+      "width": 900
+    },
+    "voice-bar": {
+      "height": 120,
+      "width": 476
+    }
+  },
+  "zh-Hant": {
+    "control-popover": {
+      "height": 580,
+      "width": 340
+    },
+    "onboarding-features": {
+      "height": 692,
+      "width": 560
+    },
+    "onboarding-permissions": {
+      "height": 692,
+      "width": 560
+    },
+    "selection-actions": {
+      "height": 327,
+      "width": 310
+    },
+    "settings-dictionary": {
+      "height": 425,
+      "width": 700
+    },
+    "settings-general": {
+      "height": 832,
+      "width": 700
+    },
+    "settings-history": {
+      "height": 650,
+      "width": 700
+    },
+    "settings-history-meeting": {
+      "height": 805,
+      "width": 700
+    },
+    "settings-llm": {
+      "height": 832,
+      "width": 700
+    },
+    "settings-snippets": {
+      "height": 747,
+      "width": 700
+    },
+    "settings-status": {
+      "height": 648,
       "width": 700
     },
     "settings-stt": {
